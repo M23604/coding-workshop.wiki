@@ -1,0 +1,98 @@
+{
+  "main": {
+    "id": "97bfa0cd96845751",
+    "type": "split",
+    "children": [
+      {
+        "id": "5a07ba570d7dc7b7",
+        "type": "leaf",
+        "state": {
+          "type": "markdown",
+          "state": {
+            "file": "_Sidebar.md",
+            "mode": "source",
+            "source": false
+          }
+        }
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "dfb5984f3583966c",
+    "type": "split",
+    "children": [
+      {
+        "id": "5a3b693e01ebbce9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ed2c8e6f1547173d",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {}
+            }
+          },
+          {
+            "id": "163679dcd3e1c48e",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "d2fd1d5ab99bf80e",
+    "type": "split",
+    "children": [
+      {
+        "id": "09bafb8ce73d682c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d316adc20254785d",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "_Sidebar.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "active": "5a07ba570d7dc7b7",
+  "lastOpenFiles": [
+    "_Sidebar.md",
+    "Lesson-0-(Installation).md",
+    "Lesson-0---Installation.md",
+    "Home.md",
+    "_Footer.md"
+  ]
+}
