@@ -12,6 +12,8 @@ Coding requires some math, and that calls for some **arithmetic operators**.
 | <code>%</code>   | Modulus        | <code>9 % 6 = 3</code>   |
 | <code>**</code>  | Exponentiation | <code>5 ** 2 = 25</code> |
 
+> Remember _**never**_ to use <code>^</code> for exponents! It is a bitwise operator with a totally different function. It may not always throw an error, which means that you may unknowingly end up with a wrong output!
+
 Seems simple enough? Yes!
 
 But wait... what _is_ floor division and modulus?
