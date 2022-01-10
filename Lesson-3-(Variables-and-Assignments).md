@@ -21,7 +21,10 @@ Unlike in maths:
 
 
 To define a variable with name "var_1" and value of 2.5, <br />
-`var_1 = 2.5`
+```py
+var_1 = 2.5
+```
+This is called **variable assignment**, since we are assigning a value to a variable.
 
 Now, we can check the value of the variables var_1:<br />
 ```py
