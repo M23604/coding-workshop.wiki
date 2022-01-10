@@ -9,7 +9,19 @@
         "state": {
           "type": "markdown",
           "state": {
-            "file": "_Sidebar.md",
+            "file": "Lesson-1-(Intro-To-Python-and-IDLE).md",
+            "mode": "source",
+            "source": false
+          }
+        }
+      },
+      {
+        "id": "646efe02430207a0",
+        "type": "leaf",
+        "state": {
+          "type": "markdown",
+          "state": {
+            "file": "Home.md",
             "mode": "source",
             "source": false
           }
@@ -69,7 +81,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "Home.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -87,12 +99,13 @@
     "width": 300,
     "collapsed": true
   },
-  "active": "5a07ba570d7dc7b7",
+  "active": "646efe02430207a0",
   "lastOpenFiles": [
-    "_Sidebar.md",
-    "Lesson-0-(Installation).md",
-    "Lesson-0---Installation.md",
     "Home.md",
+    "Lesson-1-(Intro-To-Python-and-IDLE).md",
+    "Lesson-0-(Installation).md",
+    "_Sidebar.md",
+    "Lesson-0---Installation.md",
     "_Footer.md"
   ]
 }
