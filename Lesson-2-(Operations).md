@@ -43,19 +43,23 @@ All of this is the same as in math!
 
 For example...
 
-<code>>>> 3 * 5 ** 2</code>
-<br><code>75</code>
-
-<code>>>> (3 * 5) ** 2</code>
-<br><code>225</code>
-
-<code>>>> 3 + 4 - 2 ** 3</code>
-<br><code>-1</code>
+```py
+>>> 3 * 5 ** 2
+75
+>>> (3 * 5) ** 2
+225
+>>> 3 + 4 - 2 ** 3
+-1
+```
 
 Simple enough? Try out some trickier exercises, and check your answers by typing it out in IDLE.
 
-<code>>>> 25 // 6 - 4 // 2 * 3 / 2</code>
+```py
+>>> 25 // 6 - 4 // 2 * 3 / 2
 
-<code>>>> 123 // 4 ** 2 - 3 / 2 ** (4 * 7 - 30)</code>
+>>> 123 // 4 ** 2 - 3 / 2 ** (4 * 7 - 30)
 
-And that's it! Remember your arithmetic operators and their orders, and you're set for most of the math that you will encounter when coding with Python.
+```
+
+And that's it! Remember your arithmetic operators and their orders, and you're set for most of the math that you will
+encounter when coding with Python.
