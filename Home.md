@@ -12,7 +12,7 @@ This Coding Workshop covers the fundamentals of the Python Programming Language,
     </tr>
     <tr>
         <td colspan="1" rowspan="2">1</td>
-        <td colspan="1" rowspan="2">Intro to Python and IDLE</td>
+        <td colspan="1" rowspan="2"><a href="./Lesson-1-(Intro-To-Python-and-IDLE).md">Intro to Python and IDLE</a></td>
         <td colspan="1" rowspan="1">Using <code>print</code> and <code>input</code> functions</td>
     </tr>
     <tr>
