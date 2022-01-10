@@ -52,7 +52,7 @@ For example...
 -1
 ```
 
-Simple enough? Try out some trickier exercises, and check your answers by typing it out in IDLE.
+Simple enough? Try out some trickier exercises, and check your answers by typing them out in IDLE.
 
 ```py
 >>> 25 // 6 - 4 // 2 * 3 / 2
