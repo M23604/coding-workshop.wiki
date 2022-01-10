@@ -24,22 +24,21 @@ To define a variable with name "var_1" and value of 2.5, <br />
 `var_1 = 2.5`
 
 Now, we can check the value of the variables var_1:<br />
-`print(var_1)
+`print(var_1) <br />
 2.5`
 
-We can reassign the value of var_1 to an integer:
-`var_1 = 5`
-`print(var_1)`
-`5`
+We can reassign the value of var_1 to an integer: <br />
+`var_1 = 5<br />
+print(var_1)<br />
+5`
 
 We can also define a variable using an existing variable:
-`var_2 = var_1` 
-`print(var_2)`
-`5`
-``
-`var_3 = var_1 * var_2 + 10`
-`print(var_3)`
-`35`
+`var_2 = var_1<br /> 
+print(var_2)<br />
+5<br /><br />
+var_3 = var_1 * var_2 + 10<br />
+print(var_3)<br />
+35`
 
 
 
