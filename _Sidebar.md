@@ -1,1 +1,0 @@
-Teaching people how to write code, one type at a time.
