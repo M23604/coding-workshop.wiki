@@ -20,12 +20,12 @@ Unlike in maths:
 * Variables need not represent numbers. You can store other things in variables, like letters/words (known as strings) (Chapter 4), functions (Chapter 7), or lists (Chapter 8)
 
 
-To define a variable with name "var_1" and value of 2.5,
+To define a variable with name "var_1" and value of 2.5, <br />
 `var_1 = 2.5`
 
-Now, we can check the value of the variables var_1:
-`print(var_1)`
-`2.5`
+Now, we can check the value of the variables var_1:<br />
+`print(var_1)
+2.5`
 
 We can reassign the value of var_1 to an integer:
 `var_1 = 5`
