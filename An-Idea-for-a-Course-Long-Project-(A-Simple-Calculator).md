@@ -23,3 +23,128 @@ Get them to code the following:
 
 ```py
 print("Addition Calculator")
+num_1 = input("Enter number 1: ")
+num_2 = input("Enter number 2: ")
+result = num_1 + num_2
+print(result)
+```
+
+This does not work properly. Tell them you'll take an aside to explain why.
+
+
+Chapter 4: Types
+
+Show that functions take in only certain types and return only certain types. Show them Python typecasting and where it goes wrong. Show them the concat operation too.
+
+Get them to code the following (with some ✨aesthetic improvements✨):
+
+```py
+print("Addition Calculator")
+num_1 = int(input("Enter number 1: "))
+num_2 = int(input("Enter number 2: "))
+result = num_1 + num_2
+print("The answer is " + str(result))
+```
+
+Chapter 5: Conditionals
+
+Now, we wish to extend this to the four arithmetic operations: addition, subtraction, multiplication and division.
+The user not only needs to specify the two numbers but also what type of operation they want to carry out.
+But how do you do this? We will have to code four different lines for the four different operations, but we only want the relevant line to run!
+
+```py
+#Python runs all the lines in order. The final value of result will always be num_1 divided by num_2, since it replaces the previous values in the last line
+result = num_1 + num_2
+result = num_1 - num_2
+result = num_1 * num_2
+result = num_1 / num_2
+```
+
+This is where **if statements** come in.
+
+The structure of an if statement goes:
+```py
+if(condition):
+    #These lines will only execute if condition is True
+```
+
+So now we can write our calculator program:
+```py
+print("All-Purpose Calculator")
+num_1 = int(input("Enter number 1: "))
+num_2 = int(input("Enter number 2: "))
+operation = input("Enter operation (+,-,*,/): ")
+if(operation == "+"):
+    result = num_1 + num_2
+if(operation == "-"):
+    result = num_1 - num_2
+if(operation == "*"):
+    result = num_1 * num_2
+if(operation == "/"):
+    result = num_1 / num_2
+print("The answer is " + str(result))
+```
+
+This works! But we can simplify it with the **else statement** :
+```py
+if(condition):
+    #These lines will only run if condition is True
+else:
+    #These lines will only run if condition is False
+```
+
+Since the only four options are +, -, * or /, we need not check in the last if statement if `operation == "/"` . We can just assume it is "/", since there are no other options.
+
+```py
+print("All-Purpose Calculator")
+num_1 = int(input("Enter number 1: "))
+num_2 = int(input("Enter number 2: "))
+operation = input("Enter operation (+,-,*,/): ")
+if(operation == "+"):
+    result = num_1 + num_2
+if(operation == "-"):
+    result = num_1 - num_2
+if(operation == "*"):
+    result = num_1 * num_2
+else:
+    result = num_1 / num_2
+print("The answer is " + str(result))
+```
+
+This works! But we can simplify it with the **else statement** :
+```py
+if(condition):
+    #These lines will only run if condition is True
+else:
+    #These lines will only run if condition is False
+```
+
+At this juncture, get them to test the four different operations. There should be an error when using + or -. Ask them if they know why it is not working.
+
+Tell them the reason. How to fix? elif!
+
+```py
+if(condition_1):
+    #These lines will only run if condition is True
+elif(condition_2):
+    #These lines will only run if condition_1 is False and condition_2 is True
+else:
+    #These lines will only run if condition is False
+```
+
+With elif,
+```py
+print("All-Purpose Calculator")
+num_1 = int(input("Enter number 1: "))
+num_2 = int(input("Enter number 2: "))
+operation = input("Enter operation (+,-,*,/): ")
+if(operation == "+"):
+    result = num_1 + num_2
+elif(operation == "-"):
+    result = num_1 - num_2
+elif(operation == "*"):
+    result = num_1 * num_2
+else:
+    result = num_1 / num_2
+print("The answer is " + str(result))
+```
