@@ -2,7 +2,7 @@ Let's go back to maths. In algebra, _x_ is used as a representation of a number.
 
 Most languages (including Python) have variables at their core. In Python, you can imagine the variable as a labelled box storing a value. You can replace the value in the box at any time. For the example of x = 3, you can visualize it like so:
 
-
+![](https://github.com/M22504/coding-workshop/blob/master/wiki/WhatsApp%20Image%202022-01-10%20at%208.03.06%20PM.jpeg)
 
 Variables consist of two important parts: the name and the value.
 
