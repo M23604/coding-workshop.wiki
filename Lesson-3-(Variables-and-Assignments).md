@@ -9,6 +9,7 @@ Variables consist of two important parts: the name and the value.
 ## Variable Name
 
 Unlike in maths:
+* Variable names must be unique (there are minor exceptions)
 * Variable names can be more than a letter. "score", "camel_1" and "x" are all valid variable names
 * Variable names CANNOT start with a number, symbol or Unicode character. "123_o", "$_$" and "γ_intensity" are not allowed
 * Variable names CANNOT be special names used in Python. For example, since `print()` is a Python function, "print" is not a valid name. However, "print_1" and other names that do not match exactly are allowed
