@@ -14,6 +14,11 @@ Unlike in maths:
 * Variable names CANNOT start with a number, symbol or Unicode character. "123_o", "$_$" and "γ_intensity" are not allowed
 * Variable names CANNOT be special names used in Python. For example, since `print()` is a Python function, "print" is not a valid name. However, "print_1" and other names that do not match exactly are allowed
 
+Conventionally,
+* Variables are written with short, meaningful names
+* Variables are written in camelCase, where the first word is lowercase but all following words are propercase
+* Variables 
+
 
 ## Variable Value
 
