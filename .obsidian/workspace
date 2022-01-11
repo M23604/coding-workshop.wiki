@@ -4,26 +4,12 @@
     "type": "split",
     "children": [
       {
-        "id": "5a07ba570d7dc7b7",
+        "id": "e3cae9a97892519f",
         "type": "leaf",
         "state": {
-          "type": "markdown",
+          "type": "kanban",
           "state": {
-            "file": "The-Insanity-of-Python-History.md",
-            "mode": "source",
-            "source": false
-          }
-        }
-      },
-      {
-        "id": "7fa6f9c8292b4d92",
-        "type": "leaf",
-        "state": {
-          "type": "markdown",
-          "state": {
-            "file": "Lesson-0-(Installation).md",
-            "mode": "source",
-            "source": false
+            "file": "Plans/Lesson Plans.md"
           }
         }
       }
@@ -81,7 +67,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "The-Insanity-of-Python-History.md",
+                "file": "Plans/Lesson Plans.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -99,14 +85,17 @@
     "width": 300,
     "collapsed": true
   },
-  "active": "5a07ba570d7dc7b7",
+  "active": "e3cae9a97892519f",
   "lastOpenFiles": [
+    "Plans/Lesson Plans.md",
     "The-Insanity-of-Python-History.md",
-    "Home.md",
-    "Lesson-1-(Intro-To-Python-and-IDLE).md",
     "Lesson-0-(Installation).md",
-    "_Sidebar.md",
-    "Lesson-0---Installation.md",
-    "_Footer.md"
+    "Day Planners/Day Planner-20220111.md",
+    "Lesson-4-(Types).md",
+    "Pasted image 20220111145528.png",
+    "Pasted image 20220111145515.png",
+    "Pasted image 20220110201530.png",
+    "Home.md",
+    "Lesson-1-(Intro-To-Python-and-IDLE).md"
   ]
 }

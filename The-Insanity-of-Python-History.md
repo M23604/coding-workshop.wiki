@@ -5,16 +5,11 @@ What is Python?
 Python is derived from the Greek word, _Puthōn_, which is the historic name of a huge serpent killed by Apollo, and it is from here that our story begins, with the trials of a certain sun god, by the name of Apollo.
 
 ### The Myth of _Puthōn_
-Who is _Puthōn_? You sure you want to know? The story of its life is not for the faint of heart. If somebody said it was a happy little tale, if somebody told you it was just an average ordinary snake, not a care in the world, somebody lied. But let me assure you: This, like any story worth telling, is all about a god. That god. The god next door. Apollo. The god _Puthōn_ had hated since before he was even born. 
-
-
-He'd like to say that's him sitting atop Apollo.
-
-
-Aw, heck, he'd even take him.
-
+Who is _Puthōn_? You sure you want to know? The story of its life is not for the faint of heart. If somebody said it was a happy little tale, if somebody told you it was just an average ordinary snake, not a care in the world, somebody lied. But let me assure you: This, like any story worth telling, is all about a god. That god. The god next door. Apollo. The god _Puthōn_ had hated since before he was even born.
 
 _That's_ him.
+
+![[Pasted image 20220111145528.png]]
 
 Yeah, that's not very inspiring, is it?
 
