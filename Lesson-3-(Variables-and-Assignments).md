@@ -60,7 +60,7 @@ print(var_1)
 There are other assignment operators which act as shortcuts for these cases:
 <table>
 <tr>
-<tc>Statement</tc><tc>Equivalent Statement (using Assignment Operators)</tc>
+<th>Statement</th><th>Equivalent Statement (using Assignment Operators)</th>
 </tr>
 <tr>
 <td>var = var + 1</td><td>var += 1</td>
