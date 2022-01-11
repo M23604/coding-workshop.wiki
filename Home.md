@@ -2,7 +2,8 @@ Welcome to the Python Coding Workshop!
 
 ## The Curriculum
 
-This Coding Workshop covers the fundamentals of the Python Programming Language, and is ideally taught over 3 Days with 2 Hours of Lessons per day. The topics are as follows:
+This Coding Workshop covers the fundamentals of the Python Programming Language, and is ideally taught over 3 Days with
+2 Hours of Lessons per day. The topics are as follows:
 
 <table>
     <tr>
@@ -36,7 +37,7 @@ This Coding Workshop covers the fundamentals of the Python Programming Language,
     </tr>
     <tr>
         <td colspan="1" rowspan="2">4</td>
-        <td colspan="1" rowspan="2">Types</td>
+        <td colspan="1" rowspan="2"><a href="https://github.com/M22504/coding-workshop/wiki/Lesson-4-(Types)">Types</a></td>
         <td colspan="1" rowspan="1"><code>int</code>, <code>float</code> and <code>bool</code></td>
     </tr>
     <tr>
