@@ -148,3 +148,38 @@ else:
     result = num_1 / num_2
 print("The answer is " + str(result))
 ```
+
+Chapter 6: Loops
+
+Tell them the aim is to add the square root operation to the calculator. First, square root only accepts one argument. So get them to use existing knowledge to add this consideration.
+
+```py
+print("All-Purpose Calculator")
+operation = input("Enter operation (+,-,*,/,sqrt): ")
+if(operation == "sqrt"):
+    num_1 = int(input("Enter number: "))
+    #result = ...
+else:
+    num_1 = int(input("Enter number 1: "))
+    num_2 = int(input("Enter number 2: "))
+    if(operation == "+"):
+        result = num_1 + num_2
+    elif(operation == "-"):
+        result = num_1 - num_2
+    elif(operation == "*"):
+        result = num_1 * num_2
+    else:
+        result = num_1 / num_2
+print("The answer is " + str(result))
+```
+
+We will not use math.sqrt!! That function is for soulless plebs like fifth year CS students.
+We will go the old fashioned way: the Babylonian method.
+
+For the unfamiliar, to approximate the sqrt of n,
+1. Pick a random positive number a from 0 to n exclusive.
+2. Let b = n / a
+3. If abs(b-a) > EPSILON, let a be the arithmetic mean of a and b (geometric mean also can but like... no) and repeat steps 2-3
+4. This converges surprisingly quickly
+
+This is also a good time to introduce them to the concept of EPSILONs.
