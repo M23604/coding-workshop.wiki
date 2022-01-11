@@ -1,4 +1,4 @@
-Let's go back to maths. In algebra, _x_ is used as a representation of a number. If I let x = 33241, it follows that 3_x_ = 99723, _x_ + 1 = 33242, without me needing to write the original number again. Since the value of _x_ can vary, we call it a **variable**.
+Let's go back to maths. In algebra, _x_ is used as a representation of a number. If I let x = 33241, it follows that 3 _x_ = 99723, _x_ + 1 = 33242, without me needing to write the original number again. Since the value of _x_ can vary, we call it a **variable**.
 
 Most languages (including Python) have variables at their core. In Python, you can imagine the variable as a labelled box storing a value. You can replace the value in the box at any time. For the example of x = 3, you can visualize it like so:
 
@@ -24,7 +24,7 @@ To define a variable with name "var_1" and value of 2.5, <br />
 ```py
 var_1 = 2.5
 ```
-This is called **variable assignment**, since we are assigning a value to a variable.
+This is called **variable assignment**, since we are assigning a value to a variable. The equals sign is know as an **assignment operator**. It is an operator, just like the mathematical operators in Chapter 2.
 
 Now, we can check the value of the variables var_1:<br />
 ```py
@@ -49,6 +49,36 @@ var_3 = var_1 * var_2 + 10
 print(var_3)
 35
 ```
+
+We can even change a variable using itself:
+```py
+var_1 = 12 - var_1
+print(var_1)
+7
+```
+
+There are other assignment operators which act as shortcuts for these cases:
+<table>
+<tr>
+<tc>Statement</tc><tc>Equivalent Statement (using Assignment Operators)</tc>
+</tr>
+<tr>
+<td>var = var + 1</td><td>var += 1</td>
+</tr>
+<tr>
+<td>var = var - 1</td><td>var -= 1</td>
+</tr>
+<tr>
+<td>var = var * 10</td><td>var *= 10</td>
+</tr>
+<tr>
+<td>var = var / 15</td><td>var /= 15</td>
+</tr>
+<tr>
+<td>var = var % 2</td><td>var %= 2</td>
+</tr>
+</table>
+
 
 
 
