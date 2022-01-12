@@ -1,4 +1,4 @@
-## Some math
+## Some Math
 
 Coding requires math, and that calls for some **arithmetic operators**.
 
