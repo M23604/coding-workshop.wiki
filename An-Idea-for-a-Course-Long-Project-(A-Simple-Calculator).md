@@ -322,7 +322,7 @@ if(operation == "sqrt"):
         a = (a + b) / 2
         b = num_1 / a
     print("The answer is " + str(a))
-if(operation == "abs"):
+elif(operation == "abs"):
     num_1 = int(input("Enter number: "))
     result = custom_abs(num_1)
     print("The answer is " + str(result))
@@ -346,3 +346,44 @@ Show them the multiple uses of arrays!
 1. Simplifying the switch cases
 2. Calculator memory
 3. Average function
+
+1. 
+```py
+EPSILON = 0.05
+single_ops = ["sqrt","abs"]
+
+def custom_abs(n):
+    if(n >= 0):
+        return n
+    else:
+        return -n
+
+print("All-Purpose Calculator")
+operation = input("Enter operation (+,-,*,/,sqrt,abs): ")
+if(operation in single_ops):
+    if(operation == "sqrt"):
+        num_1 = int(input("Enter number: "))
+        a = num_1 / 2
+        b = num_1 / a
+        while(a-b > EPSILON):
+            print("Iteration " + str(i + 1) + ": a = " + str(a) + ", b = " + str(b))
+            a = (a + b) / 2
+            b = num_1 / a
+        print("The answer is " + str(a))
+    else:
+        num_1 = int(input("Enter number: "))
+        result = custom_abs(num_1)
+        print("The answer is " + str(result))
+else:
+    num_1 = int(input("Enter number 1: "))
+    num_2 = int(input("Enter number 2: "))
+    if(operation == "+"):
+        result = num_1 + num_2
+    elif(operation == "-"):
+        result = num_1 - num_2
+    elif(operation == "*"):
+        result = num_1 * num_2
+    else:
+        result = num_1 / num_2
+print("The answer is " + str(result))
+```
