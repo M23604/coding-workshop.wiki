@@ -7,9 +7,11 @@
         "id": "f473c7587460e19a",
         "type": "leaf",
         "state": {
-          "type": "kanban",
+          "type": "markdown",
           "state": {
-            "file": "Plans/Lesson Plans.md"
+            "file": "Lesson-9-(External-Modules).md",
+            "mode": "source",
+            "source": false
           }
         }
       }
@@ -67,7 +69,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Plans/Lesson Plans.md",
+                "file": "Lesson-9-(External-Modules).md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -95,7 +97,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Plans/Lesson Plans.md"
+                "file": "Lesson-9-(External-Modules).md"
               }
             }
           }
@@ -108,15 +110,15 @@
   },
   "active": "f473c7587460e19a",
   "lastOpenFiles": [
-    "Plans/Lesson Plans.md",
-    "Lesson-3-(Variables-and-Assignments).md",
-    "Lesson-0-(Installation).md",
-    "Home.md",
-    "Slides.md",
+    "Lesson-9-(External-Modules).md",
+    "Idea-for-a-Course-Long-Project-(A-Simple-Calculator).md",
+    "Lesson-5-(Conditionals).md",
     "The-Insanity-of-Python-History.md",
-    "Lesson-4-(Types).md",
     "Pasted image 20220111145515.png",
-    "Lesson-2-(Operations).md",
-    "Lesson-1-(Intro-To-Python-and-IDLE).md"
+    "Pasted image 20220111145528.png",
+    "Plans/Lesson Plans.md",
+    "Home.md",
+    "_Footer.md",
+    "Lesson-3-(Variables-and-Assignments).md"
   ]
 }

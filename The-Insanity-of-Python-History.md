@@ -1,4 +1,10 @@
-Alright, let's get started.
+### \[Fly, you fools, if you value sanity. There is none here.\]
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+They're gone? Alright, let's get started.
 
 What is Python?
 
