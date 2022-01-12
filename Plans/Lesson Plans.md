@@ -17,7 +17,7 @@ kanban-plugin: basic
 ## Lessons In Progress
 
 - [ ] Lesson 1 (Intro to Python and IDLE)<br>_by Prannaya_
-- [ ] Lesson 3 (Variables and Assignments)<br><br>- Minor Bugfixes<br>- Formatting Fixes<br><br>_by Leemen_<br>_editing by Prannaya_
+- [ ] Lesson 3 (Variables and Assignments)<br><br>- Minor Bugfixes<br>- Formatting Fixes<br><br>_by Leemen_<br>_editing by Vikram_
 - [ ] Lesson 4 (Types)<br>_by I-Shiang_
 - [ ] Lesson 5 (Control Flow)<br>_by Leemen_
 

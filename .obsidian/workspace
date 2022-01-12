@@ -77,6 +77,27 @@
                 "unlinkedCollapsed": true
               }
             }
+          },
+          {
+            "id": "4fd77f0a64ba47b9",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              }
+            }
+          },
+          {
+            "id": "cff95449e15f54b1",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Plans/Lesson Plans.md"
+              }
+            }
           }
         ]
       }
@@ -88,14 +109,14 @@
   "active": "e3cae9a97892519f",
   "lastOpenFiles": [
     "Plans/Lesson Plans.md",
-    "An-Idea-for-a-Course-Long-Project-(A-Simple-Calculator).md",
-    "Lesson-1-(Intro-To-Python-and-IDLE).md",
-    "Lesson-2-(Operations).md",
+    "Lesson-3-(Variables-and-Assignments).md",
+    "Lesson-0-(Installation).md",
+    "Home.md",
+    "Slides.md",
+    "The-Insanity-of-Python-History.md",
     "Lesson-4-(Types).md",
     "Pasted image 20220111145515.png",
-    "Lesson-0-(Installation).md",
-    "Lesson-5-(Conditionals).md",
-    "The-Insanity-of-Python-History.md",
-    "Day Planners/Day Planner-20220111.md"
+    "Lesson-2-(Operations).md",
+    "Lesson-1-(Intro-To-Python-and-IDLE).md"
   ]
 }

@@ -13,7 +13,7 @@ This Coding Workshop covers the fundamentals of the Python Programming Language,
     </tr>
     <tr>
         <td colspan="1" rowspan="2">1</td>
-        <td colspan="1" rowspan="2"><a href="https://github.com/M22504/coding-workshop/wiki/Lesson-1-(Intro-To-Python-and-IDLE).md">Intro to Python and IDLE</a></td>
+        <td colspan="1" rowspan="2"><a href="https://github.com/M22504/coding-workshop/wiki/Lesson-1-(Intro-To-Python-and-IDLE)">Intro to Python and IDLE</a></td>
         <td colspan="1" rowspan="1">Using <code>print</code> and <code>input</code> functions</td>
     </tr>
     <tr>
@@ -45,7 +45,7 @@ This Coding Workshop covers the fundamentals of the Python Programming Language,
     </tr>
     <tr>
         <td colspan="1" rowspan="3">5</td>
-        <td colspan="1" rowspan="3">Conditionals</td>
+        <td colspan="1" rowspan="3"><a href="https://github.com/M22504/coding-workshop/wiki/Lesson-5-(Conditionals)">Conditionals</a></td>
         <td colspan="1" rowspan="1"><code>if</code> Statement</td>
     </tr>
     <tr>
