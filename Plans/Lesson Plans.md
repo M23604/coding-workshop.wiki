@@ -6,20 +6,21 @@ kanban-plugin: basic
 
 ## Lessons To Do
 
-- [ ] Lesson 6 (Loops)
-- [ ] Lesson 7 (Functions)
-- [ ] Lesson 8 (Arrays)
-- [ ] Lesson 9 (External Modules)
-- [ ] Lesson 10 (Exception Handling)
-- [ ] Lesson 11 (Pip and the Open-Source Community)
+- [ ] Lesson 6 (Loops)<br>_by Marcus_
+- [ ] Lesson 7 (Functions)<br>_by Vikram_
+- [ ] Lesson 8 (Arrays)<br>_by Marcus_
+- [ ] Lesson 9 (External Modules)<br>_by Wei Pyn_
+- [ ] Lesson 10 (Exceptions)<br>_by Pin Che_
+- [ ] Lesson 11 (External Systems)<br>_by Prannaya_
 
 
 ## Lessons In Progress
 
 - [ ] Lesson 1 (Intro to Python and IDLE)<br>_by Prannaya_
-- [ ] Lesson 3 (Variables and Assignments)<br><br>- Minor Bugfixes<br>- Formatting Fixes<br><br>_by Leemen_<br>_editing by Vikram_
+- [ ] Lesson 3 (Variables and Assignments)<br><br>- Minor Bugfixes<br>- Formatting Fixes<br><br>_by Leemen_
 - [ ] Lesson 4 (Types)<br>_by I-Shiang_
-- [ ] Lesson 5 (Control Flow)<br>_by Leemen_
+- [ ] Lesson 5 (Conditionals)<br>_by Leemen_
+- [ ] Lesson Project - Calculator<br>_by Leemen_
 
 
 ## Lessons Completed
@@ -31,8 +32,8 @@ kanban-plugin: basic
 
 ## Miscallaneous
 
-- [ ] Lesson Project - Calculator<br>_by Leemen_
 - [ ] Random Insane Python Backstory<br>_by Prannaya_
+- [ ] Advanced Reading<br>_by Vikram?_
 
 
 

@@ -4,7 +4,7 @@
     "type": "split",
     "children": [
       {
-        "id": "e3cae9a97892519f",
+        "id": "f473c7587460e19a",
         "type": "leaf",
         "state": {
           "type": "kanban",
@@ -106,7 +106,7 @@
     "width": 300,
     "collapsed": true
   },
-  "active": "e3cae9a97892519f",
+  "active": "f473c7587460e19a",
   "lastOpenFiles": [
     "Plans/Lesson Plans.md",
     "Lesson-3-(Variables-and-Assignments).md",
