@@ -1,3 +1,5 @@
+# TEACH NONE
+
 Now that you know what variables are and what data they can store, it is time to introduce **types**, which denotes what
 sort of data a variable contains.
 
