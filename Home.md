@@ -38,10 +38,10 @@ This Coding Workshop covers the fundamentals of the Python Programming Language,
     <tr>
         <td colspan="1" rowspan="2">4</td>
         <td colspan="1" rowspan="2"><a href="https://github.com/M22504/coding-workshop/wiki/Lesson-4-(Types)">Types</a></td>
-        <td colspan="1" rowspan="1"><code>int</code>, <code>float</code> and <code>bool</code></td>
+        <td colspan="1" rowspan="1"><code>int</code>, <code>float</code>, <code>bool</code>, <code>str</code>, <code>None</code></td>
     </tr>
     <tr>
-        <td colspan="1" rowspan="1">Strings (<code>str</code>)</td>
+        <td colspan="1" rowspan="1">Typecasting</td>
     </tr>
     <tr>
         <td colspan="1" rowspan="3">5</td>
@@ -71,7 +71,7 @@ This Coding Workshop covers the fundamentals of the Python Programming Language,
         <td colspan="1" rowspan="1"><code>return</code> Statement and <code>lambda</code> Functions</td>
     </tr>
     <tr>
-        <td colspan="1" rowspan="1">Functions as Objects (e.g. <code>map</code>, <code>filter</code> etc)</td>
+        <td colspan="1" rowspan="1">Functions as Objects (e.g. <code>map</code>, <code>filter</code>, etc.)</td>
     </tr>
     <tr>
         <td colspan="1" rowspan="2">8</td>
