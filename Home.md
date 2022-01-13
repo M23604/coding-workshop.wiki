@@ -41,7 +41,7 @@ This Coding Workshop covers the fundamentals of the Python Programming Language,
         <td colspan="1" rowspan="1"><code>int</code>, <code>float</code>, <code>bool</code>, <code>str</code>, <code>None</code></td>
     </tr>
     <tr>
-        <td colspan="1" rowspan="1">Typecasting</td>
+        <td colspan="1" rowspan="1">Type Casting</td>
     </tr>
     <tr>
         <td colspan="1" rowspan="3">5</td>
