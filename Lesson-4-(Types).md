@@ -130,6 +130,68 @@ This example was shown earlier. See that the <code>type(a)</code> was automatica
 
 ### Explicit
 
-Explicit type casting is performed by 
+Explicit type casting is performed by typing out certain functions to convert the type. Common type casting functions include: <code>int()</code>, <code>float()</code>, and <code>str()</code>.
 
-https://www.geeksforgeeks.org/type-casting-in-python-implicit-and-explicit-with-examples/
+Wait... but since we already have implicit type casting, why would we ever need to explicitly convert the type?
+
+Here's why:
+
+```py
+>>> a = "3"
+>>> b = 2
+>>> a + b
+Traceback (most recent call last):
+  File "<pyshell#3>", line 1, in <module>
+    a + b
+TypeError: can only concatenate str (not "int") to str
+>>> a + str(b)                                                                                                                  
+'32'
+>>> int(a) + b
+5
+```
+
+We cannot add a variable of type <code>str</code> with another of type <code>int</code>. However, by explicitly casting the type, we get either <code>"32"</code> (this is known as [string concatenation](https://www.w3schools.com/python/gloss_python_string_concatenation.asp), where additional strings are stuck onto the end of the previous one), or <code>5</code> (which is simply the addition of two variables of type <code>int</code>).
+
+> Beware of invalid (or seemingly invalid) type casting.
+> 
+> For example:
+> ```py
+> >>> int("1.1")
+> Traceback (most recent call last):
+> File "<pyshell#2>", line 1, in <module>
+> int("1.1")
+> ValueError: invalid literal for int() with base 10: '1.1'
+> >>> int(True)
+> 1
+> >>> int(False)
+> 0
+> ```
+> In Python, <code>True</code> has an integer value of 1, while <code>False</code> has an integer value of 0. This may be useful when integrating booleans with arithmetic operations.
+
+#### A bit more on <code>int()</code> and <code>float()</code>
+
+```py
+>>> float(1)
+1.0
+>>> int(1.1)
+1
+>>> int(1.999)
+1
+>>> int(-1.1)
+-1
+>>> int(-1.999)
+-1
+>>> int("1")
+1
+>>> int("1.1")
+Traceback (most recent call last):
+  File "<pyshell#2>", line 1, in <module>
+    int("1.1")
+ValueError: invalid literal for int() with base 10: '1.1'
+>>> float("1.1")
+1.1
+```
+
+<code>float()</code>, when performed on an integer, simply converts it to a number with a decimal point. On the other hand, though, when <code>int()</code> is done on a float, converts its type to <code>int</code>, by ignoring everything after the decimal point. It is not the same as rounding up, down, or off! Nonetheless, it can still be useful sometimes.
+
+Also, you can convert variables of type <code>str</code> to type <code>int</code> or <code>float</code>. However <code>int("1.1")</code> throws an error, so usually when dealing with numeric strings, use <code>float()</code>.
