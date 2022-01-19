@@ -1,8 +1,8 @@
 ## Agenda
-1) What is a function?
-	1.1) Concept of Functions
-	1.2) Defining a Function
-	1.3) Calling a Function
+1) What is a function?  
+	1.1) Concept of Functions  
+	1.2) Defining a Function  
+	1.3) Calling a Function  
 2) Functions as Objects
 3) Example Functions
 
