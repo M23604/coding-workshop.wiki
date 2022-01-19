@@ -82,7 +82,7 @@ True
 
 ### <code>str</code>
 
-Strings are a sequence of characters, which can include digits and non-Latin characters. To define a string, put <code>whatever you want to say</code> between double (or single, just be consistent) quotes, like this: <code>"whatever you want to say"</code>.
+Strings are a sequence of characters, which can include digits and non-Latin characters. To define a string, put whatever you want to say between double (or single, just be consistent) quotes, like this: <code>"whatever you want to say"</code>.
 
 > Types are important!
 > ```py
