@@ -22,11 +22,11 @@ The Math module is part of the python standard library, and contains many common
 # Importing Modules
 Importing is how we gain access to all the functions defined inside a module. \
 We can import the Math module with the following simple line of code. By convention, import statements are placed at the top of your program.\
-`import math` \
+`import math`
 
 What are some useful functions of the math library?
-
-`>>> import math
+```
+>>> import math
 >>> math.pi
 3.141592653589793
 >>> math.ceil(1.5)
@@ -34,4 +34,5 @@ What are some useful functions of the math library?
 >>> math.floor(1.5)
 1
 >>> math.sqrt(64)
-8.0`
+8.0
+```
