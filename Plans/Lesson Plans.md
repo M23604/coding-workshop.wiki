@@ -6,8 +6,8 @@ kanban-plugin: basic
 
 ## Lessons To Do
 
-- [ ] Lesson 6 (Loops)<br>_by Marcus_
-- [ ] Lesson 7 (Arrays)<br>_by Marcus_
+- [ ] Lesson 6 (Arrays)<br>_by Marcus_
+- [ ] Lesson 7 (Loops)<br>_by Marcus_
 - [ ] Lesson 9 (External Modules)<br>_by Wei Pyn_
 - [ ] Lesson 10 (Exceptions)<br>_by Pin Che_
 - [ ] Lesson 11 (External Systems)<br>_by Prannaya_
