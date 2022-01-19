@@ -2,12 +2,6 @@ Hello, students.
 
 In this "lesson", I'll be teaching you how to install Python and IDLE, which are two very important systems used for Computer Science.
 
-## A Brief Introduction to Python
-
-Python is a language known for its versatility in programming paradigms and simply being quite easy to use. In fact, Python scored [a **perfect score** on the IEEE Spectrum Ranking for the Top Programming Languages](https://spectrum.ieee.org/top-programming-languages/#/index/2021/1/1/1/1/1/50/1/50/1/50/1/30/1/30/1/20/1/20/1/5/1/50/1/100/1/50/). It is well-applied in domains such as Web Development (with frameworks like [Django](https://www.djangoproject.com/), [Flask](https://flask.palletsprojects.com/en/2.0.x/) and [CherryPy](https://cherrypy.dev/)), Scientific Computing and Data Science (with libraries such as [NumPy](https://numpy.org/), [SciPy](https://scipy.org/), [Matplotlib](https://matplotlib.org/), [Pandas](https://pandas.pydata.org/) and [SymPy](https://www.sympy.org/)) and Artificial Intelligence and Machine/Deep Learning (with frameworks like [scikit-learn](https://scikit-learn.org/), [TensorFlow](https://www.tensorflow.org/), [Keras](https://keras.io/), [PyTorch](https://pytorch.org/) and [Caffe](https://caffe.berkeleyvision.org/)).
-
-Python is a very important programming language for these reasons, and we aim to teach you some of the basics of programming with this 3-day online course.
-
 ## Installing Python
 
 Python's installation is quite simplistic. Follow the following steps:
