@@ -25,7 +25,7 @@ But these four types are the most common ones that you will meet.
 
 ### <code>int</code> and <code>float</code>
 
-These types should be quite familiar as you have seen in earlier sections.
+These types should be quite familiar as you have seen them in earlier sections.
 
 ```py
 >>> a = 1
