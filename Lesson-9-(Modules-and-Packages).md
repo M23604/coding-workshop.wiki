@@ -19,7 +19,7 @@ The Math module is part of the python standard library, and contains many common
 > > Special functions \
 > > Constants
 
-## Importing Modules
+## Importing the Math module
 Importing is how we gain access to all the functions defined inside a module. \
 We can import the Math module with the following simple line of code. By convention, import statements are placed at the top of your program.\
 `import math`
@@ -48,3 +48,24 @@ The math.ceil function will take in a float as input, and rounds a number UP to 
 The math.floor function will take in a float as input, and rounds a number DOWN to the nearest integer, in this case rounding down 1.5 would return 1. \
 `>>> math.sqrt(64)` \
 The math.sqrt function will take in a number as input, and returns the square root, in this case the square root of 64 is 8. \
+
+## Importing the Random module
+Now we will import the random module, allowing us to obtain random numbers without having to write our own random functions.
+```
+>>> import random
+>>> random.seed(1337)
+>>> random.random()
+0.6177528569514706
+>>> random.random()
+0.5332655736050008
+>>> random.random()
+0.36584835924937553
+>>> random.seed(1337)
+>>> random.random()
+0.6177528569514706
+>>> random.random()
+0.5332655736050008
+>>> random.random()
+0.36584835924937553
+```
+What's happening here? `random.random` generates a float value between 0 and 1. But, those numbers are repeating and random numbers should not repeat right? Actually, using the `random.seed()` function, we have *seeded* the random number generator. The act of seeding, initializes the program with that specific number, generating random numbers based on the seed. Passing in the same seed, will result in the same random numbers being generated.
