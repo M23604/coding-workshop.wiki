@@ -128,7 +128,7 @@ Implicit type casting occurs when Python automatically converts the data type by
 
 This example was shown earlier. See that the <code>type(a)</code> was automatically converted to <code>float</code> after another <code>float</code> 0.1 was added to it.
 
-### Explicit
+#### Explicit
 
 Explicit type casting is performed by typing out certain functions to convert the type. Common type casting functions include: <code>int()</code>, <code>float()</code>, and <code>str()</code>.
 
