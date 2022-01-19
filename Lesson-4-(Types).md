@@ -49,7 +49,7 @@ However, do note that all divisions result in a <code>float</code> output.
 
 ### <code>bool</code>
 
-This section should be the most _logical_; the only possible <code>bool</code> values are <code>True</code> and <code>False</code>!
+This section should be the most logical. The only possible <code>bool</code> values are <code>True</code> and <code>False</code>!
 
 > Note that <code>True</code> and <code>False</code> must be capitalised!
 
