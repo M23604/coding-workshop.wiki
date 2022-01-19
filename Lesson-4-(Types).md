@@ -40,7 +40,7 @@ These types should be quite familiar as you have seen them in earlier sections.
 
 In the above example, you can see that when variables are instantiated as whole numbers, their assigned type is <code>int</code>. However, once operations (e.g. addition, multiplication) with variables of type <code>float</code> are performed on them, the original variable becomes a <code>float</code> too.
 
-However, do note that all divisions () result in a <code>float</code> output.
+However, do note that all divisions result in a <code>float</code> output.
 
 ```py
 >>> type(4 / 2)
