@@ -9,7 +9,7 @@
         "state": {
           "type": "markdown",
           "state": {
-            "file": "Lesson-7-(Functions).md",
+            "file": "Lesson-8-(Functions).md",
             "mode": "source",
             "source": false
           }
@@ -69,7 +69,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Lesson-7-(Functions).md",
+                "file": "Lesson-8-(Functions).md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -97,7 +97,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Lesson-7-(Functions).md"
+                "file": "Lesson-8-(Functions).md"
               }
             }
           }
@@ -110,7 +110,8 @@
   },
   "active": "f473c7587460e19a",
   "lastOpenFiles": [
-    "Lesson-7-(Functions).md",
+    "Lesson-8-(Functions).md",
+    "Plans/Lesson Plans.md",
     "Lesson-6-(Loops).md",
     "Lesson-9-(Modules-and-Packages).md",
     "Lesson-0-(Installation).md",
@@ -118,7 +119,6 @@
     "Lesson-2-(Operations).md",
     "Lesson-3-(Variables-and-Assignments).md",
     "Lesson-5-(Conditionals).md",
-    "Lesson-9-(External-Modules-and-Packages).md",
-    "Lesson-4-(Types).md"
+    "Lesson-9-(External-Modules-and-Packages).md"
   ]
 }
