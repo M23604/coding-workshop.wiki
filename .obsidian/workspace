@@ -9,7 +9,7 @@
         "state": {
           "type": "markdown",
           "state": {
-            "file": "Lesson-9-(External-Modules).md",
+            "file": "Lesson-7-(Functions).md",
             "mode": "source",
             "source": false
           }
@@ -69,7 +69,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Lesson-9-(External-Modules).md",
+                "file": "Lesson-7-(Functions).md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -97,7 +97,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Lesson-9-(External-Modules).md"
+                "file": "Lesson-7-(Functions).md"
               }
             }
           }
@@ -110,15 +110,15 @@
   },
   "active": "f473c7587460e19a",
   "lastOpenFiles": [
-    "Lesson-9-(External-Modules).md",
-    "Idea-for-a-Course-Long-Project-(A-Simple-Calculator).md",
+    "Lesson-7-(Functions).md",
+    "Lesson-9-(External-Modules-and-Packages).md",
+    "Lesson-1-(Intro-To-Python-and-IDLE).md",
+    "Lesson-0-(Installation).md",
     "Lesson-5-(Conditionals).md",
-    "The-Insanity-of-Python-History.md",
-    "Pasted image 20220111145515.png",
-    "Pasted image 20220111145528.png",
+    "Lesson-4-(Types).md",
     "Plans/Lesson Plans.md",
-    "Home.md",
-    "_Footer.md",
-    "Lesson-3-(Variables-and-Assignments).md"
+    "Lesson-3-(Variables-and-Assignments).md",
+    "Lesson-2-(Operations).md",
+    "Home.md"
   ]
 }
