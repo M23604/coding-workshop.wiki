@@ -11,7 +11,6 @@ kanban-plugin: basic
 - [ ] Lesson 11 (External Systems)<br>_by Prannaya_
 
 
-
 ## Lessons In Progress
 
 - [ ] Lesson 1 (Intro to Python and IDLE)<br>_by Prannaya_
