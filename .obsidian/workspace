@@ -7,11 +7,9 @@
         "id": "f473c7587460e19a",
         "type": "leaf",
         "state": {
-          "type": "markdown",
+          "type": "kanban",
           "state": {
-            "file": "Chapter-8-(Functions).md",
-            "mode": "source",
-            "source": false
+            "file": "Plans/Lesson Plans.md"
           }
         }
       }
@@ -69,7 +67,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Chapter-8-(Functions).md",
+                "file": "Plans/Lesson Plans.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -97,7 +95,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Chapter-8-(Functions).md"
+                "file": "Plans/Lesson Plans.md"
               }
             }
           }
@@ -110,13 +108,13 @@
   },
   "active": "f473c7587460e19a",
   "lastOpenFiles": [
-    "Chapter-8-(Functions).md",
     "Plans/Lesson Plans.md",
+    "Chapter-6-(Functions).md",
     "_Footer.md",
     "Chapter-0-(Installation).md",
     "Chapter-4-(Types).md",
     "Chapter-5-(Conditionals).md",
-    "Chapter-7-(Loops).md",
+    "Chapter-8-(Loops).md",
     "Chapter-9-(Modules-and-Packages).md",
     "Chapter-3-(Variables-and-Assignments).md",
     "Chapter-1-(Intro-To-Python-and-IDLE).md"
