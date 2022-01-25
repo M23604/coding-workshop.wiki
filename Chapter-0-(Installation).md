@@ -16,4 +16,4 @@ Python's installation is quite simplistic. Follow the following steps:
 
 And there, you've installed Python!
 
-Wait, not so fast. Your Python Version may not have been installed properly, and you can raise any questions by emailing us, given you are unable to access any of the Python utilities.
+Wait, not so fast. Your Python Version may not have been installed properly. If you run into any major problems, you can raise any questions you may have by emailing us.

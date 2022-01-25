@@ -1,15 +1,17 @@
 {
   "main": {
-    "id": "97bfa0cd96845751",
+    "id": "ae160dff5bcbcb28",
     "type": "split",
     "children": [
       {
-        "id": "f473c7587460e19a",
+        "id": "1637de67ff5db17b",
         "type": "leaf",
         "state": {
-          "type": "kanban",
+          "type": "markdown",
           "state": {
-            "file": "Plans/Lesson Plans.md"
+            "file": "Plans/Lesson Plans.md",
+            "mode": "preview",
+            "source": false
           }
         }
       }
@@ -17,15 +19,15 @@
     "direction": "vertical"
   },
   "left": {
-    "id": "dfb5984f3583966c",
+    "id": "2f7bafd7ee4fb208",
     "type": "split",
     "children": [
       {
-        "id": "5a3b693e01ebbce9",
+        "id": "022e7668f846720a",
         "type": "tabs",
         "children": [
           {
-            "id": "ed2c8e6f1547173d",
+            "id": "9185e4a2ce3e2c75",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -33,7 +35,7 @@
             }
           },
           {
-            "id": "163679dcd3e1c48e",
+            "id": "3adec2a59a1b5e78",
             "type": "leaf",
             "state": {
               "type": "search",
@@ -54,15 +56,15 @@
     "width": 300
   },
   "right": {
-    "id": "d2fd1d5ab99bf80e",
+    "id": "f87202de59ac79d1",
     "type": "split",
     "children": [
       {
-        "id": "09bafb8ce73d682c",
+        "id": "f5e5def657342709",
         "type": "tabs",
         "children": [
           {
-            "id": "d316adc20254785d",
+            "id": "dfba3fade5879d01",
             "type": "leaf",
             "state": {
               "type": "backlink",
@@ -79,7 +81,7 @@
             }
           },
           {
-            "id": "4fd77f0a64ba47b9",
+            "id": "59975710efbe9f56",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -90,7 +92,7 @@
             }
           },
           {
-            "id": "cff95449e15f54b1",
+            "id": "bcb91044bb3f4dff",
             "type": "leaf",
             "state": {
               "type": "outline",
@@ -106,17 +108,11 @@
     "width": 300,
     "collapsed": true
   },
-  "active": "f473c7587460e19a",
+  "active": "1637de67ff5db17b",
   "lastOpenFiles": [
     "Plans/Lesson Plans.md",
-    "Home.md",
-    "Lesson-1-(Intro-To-Python-and-IDLE).md",
-    "Lesson-0-(Installation).md",
-    "Lesson-9-(External-Modules-and-Packages).md",
-    "Lesson-5-(Conditionals).md",
-    "Lesson-4-(Types).md",
-    "Lesson-3-(Variables-and-Assignments).md",
-    "Lesson-2-(Operations).md",
-    "Slides.md"
+    "Chapter-8-(Functions).md",
+    "Chapter-1-(Intro-To-Python-and-IDLE).md",
+    "Chapter-0-(Installation).md"
   ]
 }

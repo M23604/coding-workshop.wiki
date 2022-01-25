@@ -11,6 +11,7 @@ kanban-plugin: basic
 - [ ] Lesson 11 (External Systems)<br>_by Prannaya_
 
 
+
 ## Lessons In Progress
 
 - [ ] Lesson 1 (Intro to Python and IDLE)<br>_by Prannaya_
@@ -26,11 +27,10 @@ kanban-plugin: basic
 ## Lessons Completed
 
 **Complete**
-- [x] Lesson 0 (Installation)<br>_by Prannaya_ @{2022-01-09}
-- [x] Lesson 2 (Operations)<br>_by I-Shiang_ @{2022-01-10}
+- [x] Chapter 0 (Installation)<br>_by Prannaya_ @{2022-01-09}
 
 
-## Miscallaneous
+## Miscellaneous
 
 - [ ] Random Insane Python Backstory<br>_by Prannaya_
 - [ ] Advanced Reading<br>_by Vikram?_

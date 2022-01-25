@@ -1,7 +1,4 @@
-Now that you know what variables are and what data they can store, it is time to introduce **types**, which denotes what
-sort of data a variable contains.
-
-## Some Type of Way
+## The types of Types
 
 | Type                  | Name           | Description                                                                                  | Example                                                       |
 |-----------------------|----------------|----------------------------------------------------------------------------------------------|---------------------------------------------------------------|
@@ -28,7 +25,7 @@ But these four types are the most common ones that you will meet.
 
 ### <code>int</code> and <code>float</code>
 
-These types should be quite familiar as you have seen in earlier sections.
+These types should be quite familiar as you have seen them in earlier sections.
 
 ```py
 >>> a = 1
@@ -43,7 +40,7 @@ These types should be quite familiar as you have seen in earlier sections.
 
 In the above example, you can see that when variables are instantiated as whole numbers, their assigned type is <code>int</code>. However, once operations (e.g. addition, multiplication) with variables of type <code>float</code> are performed on them, the original variable becomes a <code>float</code> too.
 
-However, do note that all divisions () result in a <code>float</code> output.
+However, do note that all divisions result in a <code>float</code> output.
 
 ```py
 >>> type(4 / 2)
@@ -52,7 +49,7 @@ However, do note that all divisions () result in a <code>float</code> output.
 
 ### <code>bool</code>
 
-This section should be the most _logical_; the only possible <code>bool</code> values are <code>True</code> and <code>False</code>!
+This section should be the most logical. The only possible <code>bool</code> values are <code>True</code> and <code>False</code>!
 
 > Note that <code>True</code> and <code>False</code> must be capitalised!
 
@@ -85,7 +82,7 @@ True
 
 ### <code>str</code>
 
-Strings are a sequence of characters, which can include digits and non-Latin characters. To define a string, put <code>whatever you want to say</code> between double (or single, just be consistent) quotes, like this: <code>"whatever you want to say"</code>.
+Strings are a sequence of characters, which can include digits and non-Latin characters. To define a string, put whatever you want to say between double (or single, just be consistent) quotes, like this: <code>"whatever you want to say"</code>.
 
 > Types are important!
 > ```py
