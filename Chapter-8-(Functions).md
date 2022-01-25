@@ -4,7 +4,6 @@
 	1.2) Defining a Function  
 	1.3) Calling a Function  
 2) Functions as Objects
-3) Example Functions
 
 
 ## What is a Function?
@@ -156,6 +155,3 @@ print(list2)
 ```
 
 Now that we know about memory addresses, the problem here makes sense. When we tell the computer that list2 = list1, it's not actually duplicating \[1, 2, 3, 4\]. Instead, it's assigning the Memory Address of that particular list, \[1, 2, 3, 4\], that is already assigned to list1, to list 2. And when we tell the computer to change the value of some elements of that particular list \[1, 2, 3, 4\], both list1 and list2 reflect the change, because they're two different variable names that both refer to the same memory address.
-
-## Example Functions
-//TODO
