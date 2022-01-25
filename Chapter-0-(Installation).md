@@ -1,6 +1,6 @@
 Hello, students.
 
-In this "lesson", I'll be teaching you how to install Python and IDLE, which are two very important systems used for Computer Science.
+In this "lesson", I'll be teaching you how to install Python and IDLE, which are two very important systems used for Computer Science and Programming in general.
 
 ## Installing Python
 
