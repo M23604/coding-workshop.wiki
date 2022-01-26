@@ -2,7 +2,7 @@
 
 Through the past nine chapters, you likely have encountered cases where you code abruptly terminates because something went wrong. A logical error that causes this is termed as an exception, and generally there are a few types that are common. When an exception occurs, we call it _throwing_ an exception. Generally, exceptions have the following format when they are thrown:
 
-```
+```py
 Traceback (most recent call last):
   File "(filename)", line X, in <module>
     (the line that caused the exception)
@@ -14,7 +14,7 @@ If you attempt to reproduce the example exceptions in the shell to get an unders
 ## SyntaxErrors
 You may have encountered SyntaxErrors as you went through the previous chapters. If you did encounter one, you would notice that it doesn't match the format of a thrown exception described above: that would be because SyntaxErrors are not exceptions at all. Unlike exceptions, which are thrown when logic in the program does not add up, SyntaxErrors are thrown because the code itself does not make sense -- it is incomprehensible to the computer. This usually occurs due to typos, and these must be fixed before the program runs at all. Some examples of SyntaxErrors are shown below:
 
-```
+```py
 >>> def a()
 SyntaxError: expected ':'
 >>> print("Hello World"]
@@ -31,7 +31,7 @@ There are many kinds of exceptions in Python. Here, we will be going through the
 ### NameError
 
 NameErrors occur when a term that is used, whether a variable or function, is not defined when it is trying to be used. This can arise from a few reasons. The easiest to resolve is simply that you misspelled the name of the variable, as in the example below:
-```
+```py
 >>> var1 = 5
 >>> vat1
 Traceback (most recent call last):
@@ -54,7 +54,7 @@ NameError: name 'b' is not defined
 ### TypeError
 
 TypeErrors result when something is attempted but the input is of the wrong type, for example as shown below:
-```
+```py
 >>> "1" + 1
 Traceback (most recent call last):
   File "<pyshell#2>", line 1, in <module>
@@ -62,7 +62,7 @@ Traceback (most recent call last):
 TypeError: can only concatenate str (not "int") to str
 ```
 The solution to TypeErrors is generally to use typecasting, if the operation is intentional. 
-```
+```py
 >>> int("1") + 1
 2
 ```
@@ -70,7 +70,7 @@ The solution to TypeErrors is generally to use typecasting, if the operation is 
 ### ValueError
 
 ValueErrors, meanwhile, occur if the input is of the correct type, but uses an unsupported value for the operation. For example, typecasting a string that does not contain an integer to int:
-```
+```py
 >>> int("a")
 Traceback (most recent call last):
   File "<pyshell#0>", line 1, in <module>
