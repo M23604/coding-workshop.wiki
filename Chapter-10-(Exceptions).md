@@ -92,3 +92,56 @@ Traceback (most recent call last):
     math.sqrt(-1)
 ValueError: math domain error
 ```
+
+### IndexError
+
+IndexErrors occur when an invalid index is used. This occurs when dealing with strings or lists, such as below:
+```py
+>>> str1 = "abc"
+>>> str1[3]
+Traceback (most recent call last):
+  File "<pyshell#14>", line 1, in <module>
+    str1[3]
+IndexError: string index out of range
+>>> list1 = [1, 2, 3]
+>>> list1[3]
+Traceback (most recent call last):
+  File "<pyshell#14>", line 1, in <module>
+    list1[3]
+IndexError: list index out of range
+```
+
+This commonly occurs in an "off-by-one error", where loops iterate one more time than they should, causing the attempted access of an entry one past the last location. It can also be a result of one-indexing the positions instead of zero-indexing as the language does. An example of an off-by-one error is in the following snippet:
+```py
+>>> list2 = [1, 2, 3, 4, 5, 6]
+>>> list3 = [1, 2, 3, 4, 5, 6]
+>>> for i in range(7):
+    print (list2[i] + list3[i])
+    
+2
+4
+6
+8
+10
+12
+Traceback (most recent call last):
+  File "<pyshell#19>", line 2, in <module>
+    print (list2[i] + list3[i])
+IndexError: list index out of range
+```
+Remember that the range() function is inclusive of the lower bound and exclusive of the upper bound! For safety, if you want to iterate as many times as the list has entries, the usage of `range(len(list))` is recommended.
+
+## RuntimeError
+
+RuntimeErrors are generic errors -- they are caused when the exception does not fall into any of the defined categories. A string will be displayed that describes the error.
+
+## ZeroDivisionError
+
+ZeroDivisionErrors, as the name suggests, occur when there is an attempted division by zero.
+```py
+>>> 1 / 0
+Traceback (most recent call last):
+  File "<pyshell#20>", line 1, in <module>
+    1 / 0
+ZeroDivisionError: division by zero
+```
