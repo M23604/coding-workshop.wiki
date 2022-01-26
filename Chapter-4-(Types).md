@@ -129,7 +129,7 @@ Other than "adding" strings, you can also "multiply" them!
 
 Strings are essentially an ordered list of characters, and each character can be given an **index**, which helps to identify its relative position in the string.
 
-Let's say we have the String <code>"python"</code>
+Let's say we have the String <code>"python"</code>.
 
 | p   | y   | t   | h   | o   | n   |
 |-----|-----|-----|-----|-----|-----|
