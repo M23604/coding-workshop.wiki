@@ -131,11 +131,11 @@ IndexError: list index out of range
 ```
 Remember that the range() function is inclusive of the lower bound and exclusive of the upper bound! For safety, if you want to iterate as many times as the list has entries, the usage of `range(len(list))` is recommended.
 
-## RuntimeError
+### RuntimeError
 
 RuntimeErrors are generic errors -- they are caused when the exception does not fall into any of the defined categories. A string will be displayed that describes the error.
 
-## ZeroDivisionError
+### ZeroDivisionError
 
 ZeroDivisionErrors, as the name suggests, occur when there is an attempted division by zero.
 ```py
@@ -145,3 +145,17 @@ Traceback (most recent call last):
     1 / 0
 ZeroDivisionError: division by zero
 ```
+
+## Exception Handling with try-except-else-finally
+
+Python, like most programming languages, has an in-built way of catching thrown exceptions and handling them within the code. This allows for the program to gracefully handle the error, instead of unceremoniously terminating. 
+
+**DISCLAIMER:** Do NOT use this as a way to bypass exceptions! Most exceptions that are thrown can be avoided simply by modifying the code to not throw them. Using try-except to bypass such exceptions is bad style that will slow down execution. Instead, try-except should only be used to catch errors that cannot be predicted, such as errors from user input.
+
+### The syntax and program flow of try-except-else-finally
+
+The syntax of exception handling contains up to four blocks. In the following section, we will slowly add the blocks, starting from the most fundamental components and slowly adding the remaining two.
+
+### try-except 
+
+The most basic form of exception handling uses try-except. 
