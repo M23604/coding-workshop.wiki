@@ -74,21 +74,37 @@ Now we will import the random module, allowing us to obtain random numbers witho
 >>> random.seed(1337)
 >>> random.random()
 0.6177528569514706
->>> random.random()
-0.5332655736050008
->>> random.random()
-0.36584835924937553
+>>> random.randrange(10, 20)
+18
+>>> random.choice([1,2,3,4,5])
+3
 >>> random.seed(1337)
 >>> random.random()
 0.6177528569514706
->>> random.random()
-0.5332655736050008
->>> random.random()
-0.36584835924937553
+>>> random.randrange(10, 20)
+18
+>>> random.choice([1,2,3,4,5])
+3
 ```
-What's happening here? `random.random` generates a float value between 0 and 1. But, those numbers are repeating and random numbers should not repeat right? Actually, using the `random.seed()` function, we have *seeded* the random number generator. The act of seeding, initializes the program with that specific number, generating random numbers based on the seed. Passing in the same seed, going through the same steps, will result in the same random numbers being generated.
+What's happening here?
+```py
+>>> random.random
+0.6177528569514706
+```
+This generates a float value between 0 and 1.
+```py
+>>> random.randrange(10, 20)
+18
+```
+The `randrange` function will generate a randomly selected integer between any two numbers, but excluding the last number. In this case, it will generate a number between 10 and 20, but not including 20.
+```py
+>>> random.choice([1,2,3,4,5])
+3
+```
+The `choice` function will choose a random element from a non empty sequence, in this case, it chose the number 3 from the sequence. \
+But, those numbers are repeating and random numbers should not repeat right? Actually, using the `random.seed()` function, we have *seeded* the random number generator. The act of seeding, initializes the program with that specific number, generating random numbers based on the seed. Passing in the same seed, going through the same steps, will result in the same random numbers being generated.
 
-## Importing the Antigravity module
+## Importing the Antigravity Module
 Now try importing the "antigravity" module like we did for the above modules. Did anything interesting happen? 
 <details> 
 <summary>Click to expand for the answer</summary>
