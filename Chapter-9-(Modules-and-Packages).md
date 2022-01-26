@@ -88,6 +88,18 @@ Now we will import the random module, allowing us to obtain random numbers witho
 ```
 What's happening here? `random.random` generates a float value between 0 and 1. But, those numbers are repeating and random numbers should not repeat right? Actually, using the `random.seed()` function, we have *seeded* the random number generator. The act of seeding, initializes the program with that specific number, generating random numbers based on the seed. Passing in the same seed, going through the same steps, will result in the same random numbers being generated.
 
+## Importing the Antigravity module
+Now try importing the "antigravity" module like we did for the above modules. Did anything interesting happen? 
+<details> 
+<summary>Click to expand for the answer</summary>
+
+If it opened up to this XKCD comic, it worked! \
+![](https://imgs.xkcd.com/comics/python.png) \
+It's actually a fun easter egg, explained [here](http://python-history.blogspot.com/2010/06/import-antigravity.html).
+
+</details>
+
+
 ## Conclusion and Extra Readings
 There are many packages available for our use, and you have learnt how to import them. Here is a list of the [python standard libraries](https://docs.python.org/3/library/) we can import.
 
