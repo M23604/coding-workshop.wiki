@@ -28,7 +28,7 @@ SyntaxError: unexpected indent
 ## Types of Exceptions
 There are many kinds of exceptions in Python. Here, we will be going through the types that are more commonly run into.
 
-1. NameError
+### NameError
 
 NameErrors occur when a term that is used, whether a variable or function, is not defined when it is trying to be used. This can arise from a few reasons. The easiest to resolve is simply that you misspelled the name of the variable, as in the example below:
 ```
