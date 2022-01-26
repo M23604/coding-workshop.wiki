@@ -39,7 +39,7 @@ Traceback (most recent call last):
     vat1
 NameError: name 'vat1' is not defined. Did you mean: 'var1'?
 ```
-Python is generally kind enough to try and catch typos for you, as shown above. If this is not the case, then you should check your variable scope -- perhaps you are trying to reference a local variable from a global context, such as in the following case:
+Python is generally kind enough to try and catch typos for you, as shown above. If this is not the case, then you should check your variable scope -- perhaps you are trying to reference a local variable from a global context, such as in the following case. If you encounter such an issue, consider returning the value that you have defined within the function scope to access it in the global scope, if it is required. 
 ```
 >>> def a():
     b = 5
@@ -51,5 +51,44 @@ Traceback (most recent call last):
 NameError: name 'b' is not defined
 ```
 
+### TypeError
 
+TypeErrors result when something is attempted but the input is of the wrong type, for example as shown below:
+```
+>>> "1" + 1
+Traceback (most recent call last):
+  File "<pyshell#2>", line 1, in <module>
+    "1" + 1
+TypeError: can only concatenate str (not "int") to str
+```
+The solution to TypeErrors is generally to use typecasting, if the operation is intentional. 
+```
+>>> int("1") + 1
+2
+```
 
+### ValueError
+
+ValueErrors, meanwhile, occur if the input is of the correct type, but uses an unsupported value for the operation. For example, typecasting a string that does not contain an integer to int:
+```
+>>> int("a")
+Traceback (most recent call last):
+  File "<pyshell#0>", line 1, in <module>
+    int("a")
+ValueError: invalid literal for int() with base 10: 'a'
+>>> int("2.0")
+Traceback (most recent call last):
+  File "<pyshell#5>", line 1, in <module>
+    int("2.0")
+ValueError: invalid literal for int() with base 10: '2.0'
+```
+
+Another example would be trying to take the square root of a negative number.
+```py
+>>> import math
+>>> math.sqrt(-1)
+Traceback (most recent call last):
+  File "<pyshell#7>", line 1, in <module>
+    math.sqrt(-1)
+ValueError: math domain error
+```
