@@ -86,4 +86,9 @@ Now we will import the random module, allowing us to obtain random numbers witho
 >>> random.random()
 0.36584835924937553
 ```
-What's happening here? `random.random` generates a float value between 0 and 1. But, those numbers are repeating and random numbers should not repeat right? Actually, using the `random.seed()` function, we have *seeded* the random number generator. The act of seeding, initializes the program with that specific number, generating random numbers based on the seed. Passing in the same seed, will result in the same random numbers being generated.
+What's happening here? `random.random` generates a float value between 0 and 1. But, those numbers are repeating and random numbers should not repeat right? Actually, using the `random.seed()` function, we have *seeded* the random number generator. The act of seeding, initializes the program with that specific number, generating random numbers based on the seed. Passing in the same seed, going through the same steps, will result in the same random numbers being generated.
+
+## Conclusion and Extra Readings
+There are many packages available for our use, and you have learnt how to import them. Here is a list of the [python standard libraries](https://docs.python.org/3/library/) we can import.
+
+Additionally, if you are interested, you can read up on how to [create your own package](https://packaging.python.org/en/latest/tutorials/packaging-projects/).
