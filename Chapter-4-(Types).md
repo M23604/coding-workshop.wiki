@@ -100,9 +100,89 @@ Strings are a sequence of characters, which can include digits and non-Latin cha
 > ```
 > See that we cannot add "3" with 3, as "3" is not of type <code>int</code>; it is a <code>str</code>.
 
+#### String processing
+
+##### Concatenation
+
+Concatenation is when you take one string and smoosh it with another one, using the <code>+</code> operator. You may also use <code>print(..., ...)</code>. By separating the variables with a comma, they will be printed, separated by a space. This does not only work for strings, but variables of other types too. However, concatenation using <code>+</code> only works on strings.
+
+```py
+>>> "a" + "b"
+'ab'
+>>> print("a", True, "b", 1)
+a True b 1
+>>> print("a" + True + "b" + 1)
+Traceback (most recent call last):
+  File "<pyshell#9>", line 1, in <module>
+    print("a" + True + "b" + 1)
+TypeError: can only concatenate str (not "bool") to str
+```
+
+Other than "adding" strings, you can also "multiply" them!
+
+```py
+>>> "a" * 10
+'aaaaaaaaaa'
+```
+
+##### Indexing and Slicing
+
+Strings are essentially an ordered list of characters, and each character can be given an **index**, which helps to identify its relative position in the string.
+
+Let's say we have the String <code>"python"</code>
+
+| p   | y   | t   | h   | o   | n   |
+|-----|-----|-----|-----|-----|-----|
+| 0   | 1   | 2   | 3   | 4   | 5   |
+| -6  | -5  | -4  | -3  | -2  | -1  |
+
+```py
+>>> p = "python"
+>>> len(p)
+6
+>>> p[0]
+'p'
+>>> p[4]
+'o'
+>>> p[-4]
+'t'
+```
+
+What we have just done is access the characters by their positive and negative index numbers, as shown by the table. The first character has the index 0 (this is because of zero indexing, something used extensively in coding), while the last character may be accessed with 5 or -1 (which may be more useful). To get the length of a string, use <code>len()</code>.
+
+What if we want to access a bunch of characters, not just one?
+
+```py
+>>> p[1:3]
+'yt'
+>>> p[:3]
+'pyt'
+>>> p[:-4]
+'py'
+>>> p[:-1]
+'pytho'
+>>> p[:]
+'python'
+>>> p[2:]
+'thon'
+```
+
+<code>[x:y]</code> denotes a slice, which returns the characters starting from x (inclusive) to the character right before y (exclusive). This may seem counterintuitive, but that's how coding is. You will see more of this inclusive lower bound and exclusive upper bound convention in loops, when you use <code>range()</code>. Also, when the lower or upper bound is not written (e.g. <code>[:-1]</code> or <code>[2:]</code>), we assume that the string starts/ends right from the start/end.
+
+Wait! There's more...
+
+```py
+>>> p[:4:2]
+'pt'
+>>> p[:-1:3]
+'ph'
+```
+
+There are three arguments for slicing, written like this: <code>[start:stop:step]</code>. Step tells you that the string slicing will occur every "step"-th character. For example, for <code>p[:4:2]</code>, we extract the 0th letter, skip the 1st letter, get the 2nd letter, and once again skip the 3rd letter, thus obtaining <code>"pt"</code> (<code>"p[y]t[h]"</code>). You will see these three arguments when using <code>range()</code> too. 
+
 ### <code>NoneType</code>
 
-There is only one object that corresponds to this type: <code>None</code>! It is the value of empty variables, or the return value of [functions](https://github.com/M22504/coding-workshop/wiki/Lesson-7-(Functions)) that don't return anything. Nothing much.
+There is only one object that corresponds to this type: <code>None</code>! It is the value of empty variables, or the return value of [functions](https://github.com/M22504/coding-workshop/wiki/Chapter-6-(Functions)) that don't return anything. Nothing much.
 
 ### Type Casting
 
