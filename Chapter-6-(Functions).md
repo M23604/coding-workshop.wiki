@@ -20,7 +20,7 @@ Functions are defined by the keyword def, as below:
 
 Note the round brackets (parentheses). These will be important later. Now, for the rest of the code.
 
-```
+```py
 def say_hello_world():
 	print("Hello World!")
 ```
@@ -33,7 +33,7 @@ Say that you want to write a piece of code to do some math, and have to work wit
 
 Notice the (x, y) above. Here, x and y are what are known as parameters, or arguments, which can be thought of as the inputs to the function. In Python, functions can accept almost anything as parameters, though most functions only work for parameters of specific types. In our case, our function will only work if x and y are both some kind of number. Now, for the code.
 
-```
+```py
 def pythagoras(x, y):
 	h = (x*x + y*y) ** 0.5
 	return h
@@ -43,7 +43,7 @@ The "return" keyword specifies what the function chooses to output. However, the
 
 (Note that raising something to the power of one half is mathematically equiviant to taking its square root instead.)
 
-```
+```py
 def pythagoras(x, y):
 	return (x*x + y*y) ** 0.5
 ```
@@ -51,14 +51,14 @@ def pythagoras(x, y):
 ### Calling a Function
 Once a function has been defined, it must naturally be called where needed. This is generally done by typing in the function's name, along with any parameters in parentheses. For example:
 
-```
+```py
 print(pythagoras(3, 4))
 #this prints "5"
 ```
 
 Function calls can also be used to assign values to variables.
 
-```
+```py
 hypotenuse = pythagoras(3, 4)
 print(hypotenuse)
 #this prints "5"
@@ -66,7 +66,7 @@ print(hypotenuse)
 
 A function that returns multiple variables at once returns them in the form of a list, which is frequently "unpacked", or turned into individual variables, immediately. When calling a function, make sure to include the parentheses, or you'll get a strange output that we'll discuss later.
 
-```
+```py
 def return_two_values(x, y):
 	return x + 1, y - 1
 
@@ -85,7 +85,7 @@ This following section is somewhat advanced reading, and will be skimmed over in
 
 Previously, it was mentioned that functions can take just about anything as parameters. This includes other functions. To pass a function as a parameter, simply do something along the lines of the following. The exact functions don't matter that much, this is just an example.
 
-```
+```py
 def polynomial(x):
 	return (x+1)*(x-1)*x
 
@@ -122,7 +122,7 @@ As you can see here, what's happening is that we're passing the function name "p
 
 This leads to a bigger topic, which may explain why you might have come across some strange behaviour when calling functions. For example, neclecting to include the parentheses when printing the explore_polynomial nets you the following:
 
-```
+```py
 print(explore_polynomial)
 <function explore_polynomial at 0x7fe4866d1e50>
 ```
@@ -132,7 +132,7 @@ Those characters and numbers refer to something called the "Memory Address" of t
 
 Why does this matter to you then? Because this explains a lot of strange behaviour. It explains why the following code works the way it does, for example.
 
-```
+```py
 list1 = [1,2,3,4]
 list2 = list1
 
