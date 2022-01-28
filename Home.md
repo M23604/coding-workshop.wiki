@@ -124,3 +124,29 @@ Our sessions will take place from 16th to 18th March on Zoom or Teams. The curre
 |Day 3|18th March|2 Hours|Topics 9 - 11|
 
 We have yet to trial run this curriculum, so we will require a lot more time to confirm this schedule.
+
+## Lesson Plan
+
+
+### Lesson 1
+In lesson 1, we will be covering the following topics:
+1. Intro to Python and IDLE (Expected Time: 15 minutes)
+2. Operations (Expected Time: 15 minutes)
+3. Variables and Assignments (Expected Time: 30 minutes)
+4. Types (Expected Time: 50 minutes)
+
+#### Activities in Chapter 1
+
+
+
+### Lesson 2
+5. Conditionals (Expected Time: 25 minutes)
+6. Functions (Expected Time: 30 minutes)
+7. Loops (Expected Time: 20 minutes)
+8. Arrays and Lists (Expected Time: 25 minutes)
+
+### Lesson 3
+9. Modules and Packages (Expected Time: 30 minutes)
+10. Exceptions (Expected Time: 25 minutes)
+11. External Systems - Going Forward (Expected Time: 55 minutes)
+
