@@ -387,3 +387,118 @@ else:
         result = num_1 / num_2
 print("The answer is " + str(result))
 ```
+
+1+2.
+```py
+EPSILON = 0.05
+single_ops = ["sqrt","abs"]
+history = []
+
+def custom_abs(n):
+    if(n >= 0):
+        return n
+    else:
+        return -n
+
+print("All-Purpose Calculator")
+operation = input("Enter operation (+,-,*,/,sqrt,abs): ")
+if(operation in single_ops):
+    num_1 = int(input("Enter number: "))
+    if(operation == "sqrt"):
+        a = num_1 / 2
+        b = num_1 / a
+        while(a-b > EPSILON):
+            print("Iteration " + str(i + 1) + ": a = " + str(a) + ", b = " + str(b))
+            a = (a + b) / 2
+            b = num_1 / a
+        print("The answer is " + str(a))
+    else:
+        result = custom_abs(num_1)
+        print("The answer is " + str(result))
+elif('h' in operation):
+    if(len(operation) > 1):
+        index = int(operation[1:])
+        if(index <= len(history):
+            print("The answer is " + str(history[index-1]))
+    else:
+        print(history)
+else:
+    num_1 = int(input("Enter number 1: "))
+    num_2 = int(input("Enter number 2: "))
+    if(operation == "+"):
+        result = num_1 + num_2
+    elif(operation == "-"):
+        result = num_1 - num_2
+    elif(operation == "*"):
+        result = num_1 * num_2
+    else:
+        result = num_1 / num_2
+history.append(result)
+print("The answer is " + str(result))
+```
+
+1+2+3.
+```py
+EPSILON = 0.05
+single_ops = ["sqrt","abs"]
+history = []
+
+def custom_abs(n):
+    if(n >= 0):
+        return n
+    else:
+        return -n
+
+print("All-Purpose Calculator")
+operation = input("Enter operation (+,-,*,/,sqrt,abs): ")
+result = ''
+if(operation in single_ops):
+    num_1 = int(input("Enter number: "))
+    if(operation == "sqrt"):
+        a = num_1 / 2
+        b = num_1 / a
+        while(a-b > EPSILON):
+            print("Iteration " + str(i + 1) + ": a = " + str(a) + ", b = " + str(b))
+            a = (a + b) / 2
+            b = num_1 / a
+        print("The answer is " + str(a))
+    else:
+        result = custom_abs(num_1)
+        print("The answer is " + str(result))
+elif(operation == 'average'):
+    numbers = []
+    key = ''
+    while (key != 'q'):
+        key = input("Type number (q to finish): ")
+        if(key != 'q'):
+            numbers.append(int(key))
+    result = sum(numbers) / len(numbers)
+    print("The answer is " + str(result))
+elif('h' in operation):
+    if(len(operation) > 1):
+        index = int(operation[1:])
+        if(index <= len(history):
+            print("The answer is " + str(history[index-1]))
+    else:
+        print(history)
+else:
+    num_1 = int(input("Enter number 1: "))
+    num_2 = int(input("Enter number 2: "))
+    if(operation == "+"):
+        result = num_1 + num_2
+    elif(operation == "-"):
+        result = num_1 - num_2
+    elif(operation == "*"):
+        result = num_1 * num_2
+    else:
+        result = num_1 / num_2
+
+history.append(result)
+print("The answer is " + str(result))
+```
+
+Error handling:
+
+Get them to see all the places where errors can occur.
+
+<ol><li>Operation may not be correct</li><li>Entered value may not be number</li><li>sqrt may not converge (eg negative numbers)</li></ol>

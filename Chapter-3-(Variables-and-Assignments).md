@@ -11,13 +11,13 @@ Variables consist of two important parts: the name and the value.
 Unlike in maths:
 * Variable names must be unique (there are minor exceptions)
 * Variable names can be more than a letter. "score", "camel_1" and "x" are all valid variable names
-* Variable names CANNOT start with a number, symbol or Unicode character. "123_o", "$_$" and "γ_intensity" are not allowed
+* Variable names CANNOT start with a number or symbol. "123_o" and "$" are not allowed
 * Variable names CANNOT be special names used in Python. For example, since `print()` is a Python function, "print" is not a valid name. However, "print_1" and other names that do not match exactly are allowed
+* Variables are case sensitive. That is, "variable_x" is different from "Variable_x" which is in turn also different from "variable_X".
 
 Conventionally,
 * Variables are written with short, meaningful names
-* Variables are written in camelCase, where the first word is lowercase but all following words are propercase
-* Variables 
+* Variables are named with lowercase letters, using underscores in place of spaces 
 
 
 ## Variable Value
@@ -84,7 +84,3 @@ There are other assignment operators which act as shortcuts for these cases:
 <td>var = var % 2</td><td>var %= 2</td>
 </tr>
 </table>
-
-
-
-
