@@ -40,7 +40,7 @@ Traceback (most recent call last):
 NameError: name 'vat1' is not defined. Did you mean: 'var1'?
 ```
 Python is generally kind enough to try and catch typos for you, as shown above. If this is not the case, then you should check your variable scope -- perhaps you are trying to reference a local variable from a global context, such as in the following case. If you encounter such an issue, consider returning the value that you have defined within the function scope to access it in the global scope, if it is required. 
-```
+```py
 >>> def a():
     b = 5
     return b
@@ -158,4 +158,85 @@ The syntax of exception handling contains up to four blocks. In the following se
 
 ### try-except 
 
-The most basic form of exception handling uses try-except. 
+The most basic form of exception handling uses try-except. The concept is simple: Whatever is in the try-block is _tried out_, having it run normally. If an Exception occurs, it checks all the except blocks for a the corresponding exception, and if one is found, that block runs. If none of the except blocks correspond, the exception is thrown out and the program terminates. 
+
+An example can be seen below:
+```py
+>>> try:
+    print(2 / 0)
+except ZeroDivisionError:
+    print("Cannot divide by zero!")
+
+Cannot divide by zero!
+```
+Note that try-catch should not be used in a similar manner to the above in real programs -- it is only to give you an idea of how the blocks interact. Using try-catch to bypass an overt division by zero as in the above should not be done. Instead, removing the offending line or changing it to avoid the exception should be the first thing you do. 
+
+Try-catch is commonly applied in user input, as stated above. A simple case would be the following, which attempts to compute the decimal value of a fraction with numerator and denominator given by the user.
+```py
+i1 = input("Enter numerator")
+i2 = input("Enter denominator")
+try:
+    print(int(i1) / int(i2))
+except ValueError:
+    print("Only integer values permitted")
+except ZeroDivisionError:
+    print("Cannot divide by zero!")
+```
+You may have noticed that a try block can be followed by more than one except block! Much like in conditionals, where elif clauses can be used as many times as required to catch as many cases as needed, you can have as many except clauses as you wish, one for each way you want to handle different exceptions.
+
+### The else-block
+
+The else-block goes after the except block. Recall from conditionals that the else-block is always placed at the end in a chain of if-elif-else, and runs if none of the preceding blocks do. As except blocks are like elif blocks to handle individual cases, the else block serves a similar function -- it runs if no exception is caught by the except blocks. 
+```py
+>>> try:
+    print(12 / 3)
+except ZeroDivisionError:
+    print("Cannot divide by zero!")
+else:
+    print("All good!")
+
+4.0
+All good!
+>>> try:
+    print(12 / 0)
+except ZeroDivisionError:
+    print("Cannot divide by zero!")
+else:
+    print("All good!")
+
+Cannot divide by zero!
+```
+In the first case, 12 / 3 is a perfectly valid operation, yielding the result 4, which is printed. Since no except block was triggered, the else-block executes, printing the message "All good!". In the second case, the attempted division throws a ZeroDivisionError, which thus triggers the except block immediately, and causes the else-block to be skipped.
+
+### finally
+
+Ending off the chain would be the finally-block. While the except-block is run if the corresponding exception is thrown in the try-block, and the else-block is run if no exceptions are thrown, the finally-block doesn't care: It always runs, regardless of what happens previously. Thus, the finally-block is generally used to clean-up any operations that should be done, such as closing of file streams after an attempted read.
+
+```py
+>>> try:
+    print(12 / 3)
+except ZeroDivisionError:
+    print("Cannot divide by zero!")
+else:
+    print("All good!")
+finally:
+    print("Always runs")
+
+4.0
+All good!
+Always runs
+>>> try:
+    print(12 / 0)
+except ZeroDivisionError:
+    print("Cannot divide by zero!")
+else:
+    print("All good!")
+finally:
+    print("Always runs")
+
+Cannot divide by zero!
+Always runs
+```
+Take note that the four blocks must be positioned in this order: While you can have as many except-blocks as you want, they must precede the else-block and finally-block, and there can only be one of each of the latter two. 
+
+That's all there is to the general flow of exception handling!
