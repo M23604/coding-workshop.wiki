@@ -20,3 +20,13 @@ for i in range(10):
 print("Timer over")
 ```
 In this case, the `range()` function serves as a group of things - a list of numbers from 0 to 9. Remember, Python starts counting from 0.
+
+Loops can be within loops, and the inner loop will be executed for each iteration of the outer loop:
+```py
+print("9 and 10 times table")
+for i in range(9, 11):
+    for j in range(1, 11):
+        print(i + " * " + j + " = " + (i*j))
+```
+
+And that's it for loops (for now)!
