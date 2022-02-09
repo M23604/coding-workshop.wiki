@@ -101,3 +101,33 @@ Toby
 Wilbur
 Felix
 ```
+- The `insert()` method inserts a new element at the specified index position.
+```py
+>>> crew_members.insert(3, "Tyler")
+>>> for i in crew_members:
+... print(i)
+Clay
+George
+Nick
+Tyler
+Alex
+Karl
+Thomas
+Toby
+Wilbur
+Felix
+```
+
+Exercise: Given an array `unsorted_array = [10, 4, 2, 5, 20, 21, 3]`, sort it from lowest to highest.
+
+***
+
+Thankfully, Python lists have their own `sort()` method to do this more easily.
+```py
+>>> unsorted_array.sort()
+>>> print(unsorted_array)
+[2, 3, 4, 5, 10, 20, 21]
+>>> crew_members.sort()
+>>> print(crew_members)
+['Alex', 'Clay', 'Felix', 'George', 'Karl', 'Nick', 'Thomas', 'Toby', 'Tyler', 'Wilbur']
+```
