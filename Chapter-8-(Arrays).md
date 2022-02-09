@@ -19,25 +19,85 @@ This isn't a very good way of doing things - we can't loop over the crew members
 An array is a special type of variable which holds many values. We can code our 10 crew members in an array like so:
 
 ```py
-crew_members = ["Clay", "George", "Nick", "Alex", "Karl", "Cal", "Alyssa", "Thomas", "Toby", "Wilbur"]
+>>> crew_members = ["Clay", "George", "Nick", "Alex", "Karl", "Cal", "Alyssa", "Thomas", "Toby", "Wilbur"]
 ```
 
 You can refer to individual elements of an array with their index number:
 ```py
-print("The first crew member is " + crew_members[0])
-print("The eighth crew member is " + crew_members[7])
+>>> print("The first crew member is " + crew_members[0])
+The first crew member is Clay
+>>> x = crew_members[7]
+>>> print("The eighth crew member is " + x)
+The eighth crew member is Thomas
 ```
 Remember that in Python, we start counting from `0`!
 
 We can also modify elements of an array. For most cases, a reference to an array element `crew_members[0]` is just like a reference to a variable `crew_member_0`.
 ```py
-crew_members[5] = "Red"
+>>> crew_members[5] = "Red"
+>>> print(crew_members[5])
+Red
 ```
 
 The `for` loop iterates over an array it is given. In other words, it can be used to execute code for each member of the array.
 
 ```py
-print("The crew members are:")
-for i in crew_members:
-    print(i)
+>>> for i in crew_members:
+...     print(i)
+Clay
+George
+Nick
+Alex
+Karl
+Red
+Alyssa
+Thomas
+Toby
+Wilbur
+```
+
+Arrays also have a few methods you can use on them:
+- The `len()` method returns the number of elements in the array.
+```py
+>>> print(len(crew_members))
+10
+```
+- The `append()` method adds another element to the end of the array.
+```py
+>>> crew_members.append("Felix")
+>>> print(crew_members[10])
+Felix
+```
+- For removing elements from arrays, you have two choices.
+The `remove()` method searches for the first instance of its input in the array, and removes it.
+```py
+>>> crew_members.remove("Alyssa")
+>>> for i in crew_members:
+... print(i)
+Clay
+George
+Nick
+Alex
+Karl
+Red
+Thomas
+Toby
+Wilbur
+Felix
+```
+The `pop()` method removes the element at the provided index number. It also returns the removed value, which means you can use it in functions.
+```py
+>>> print(crew_members.pop(5) + "was ejected")
+Red was ejected
+>>> for i in crew_members:
+... print(i)
+Clay
+George
+Nick
+Alex
+Karl
+Thomas
+Toby
+Wilbur
+Felix
 ```
