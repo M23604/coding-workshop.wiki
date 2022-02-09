@@ -6,13 +6,11 @@
 | <code>float</code>    | Floating point | Numbers with a decimal point                                                                 | <code>0.202</code>, <code>1.0</code>                          |
 | <code>bool</code>     | Boolean        | A logical value of either <code>True</code> or <code>False</code> only                       | <code>True</code>, <code>False</code>                         |
 | <code>str</code>      | String         | An ordered sequence of characters                                                            | <code>"Hello!"</code>, <code>"θοθ"</code>, <code>"312"</code> |
-| <code>NoneType</code> | None, or null  | A null value* | <code>None</code>                                             |
+| <code>NoneType</code> | None, or null  | A null value | <code>None</code>                                             |
 
 ...and many more...
 
 But these four types are the most common ones that you will meet.
-
-> The `null` value is different from <code>0</code>, <code>""</code>, or <code>False</code>! `null` represents a value where there is nothing. It is like the answer to the question "What letter in the alphabet comes before A?"
 
 > Python is a **dynamically typed** (or untyped) language (as opposed to statically typed ones), which means that variables do not have a pre-set type, and can change types throughout the code. This also means that the coder does not need to define the type upon instantiating it. In other words, something like <code>int a = 1</code> is not just unnecessary in Python; it throws an error!
 > 
@@ -185,6 +183,8 @@ There are three arguments for slicing, written like this: <code>[start:stop:step
 ### <code>NoneType</code>
 
 There is only one object that corresponds to this type: <code>None</code>! It is the value of empty variables, or the return value of [functions](https://github.com/M22504/coding-workshop/wiki/Chapter-6-(Functions)) that don't return anything. Nothing much.
+
+The `None` value is different from <code>0</code>, <code>""</code>, or <code>False</code>! `None` represents a value where there is nothing. It is like the answer to the question "What letter in the alphabet comes before A?"
 
 ### Type Casting
 
