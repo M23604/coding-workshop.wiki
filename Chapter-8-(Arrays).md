@@ -39,7 +39,7 @@ We can also modify elements of an array. For most cases, a reference to an array
 Red
 ```
 
-The `for` loop iterates over an array it is given. In other words, it can be used to execute code for each member of the array.
+Recall that the `for` loop iterates over a sequence? That sequence can be an array. In other words, it can be used to execute code for each member of the array.
 
 ```py
 >>> for i in crew_members:
