@@ -20,6 +20,8 @@ An array is a special type of variable which holds many values. We can code our 
 
 ```py
 >>> crew_members = ["Clay", "George", "Nick", "Alex", "Karl", "Cal", "Alyssa", "Thomas", "Toby", "Wilbur"]
+>>> print(crew_members)
+['Clay', 'George', 'Nick', 'Alex', 'Karl', 'Cal', 'Alyssa', 'Thomas', 'Toby', 'Wilbur']
 ```
 
 You can refer to individual elements of an array with their index number:
