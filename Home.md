@@ -130,23 +130,23 @@ We have yet to trial run this curriculum, so we will require a lot more time to 
 
 ### Lesson 1
 In lesson 1, we will be covering the following topics:
-1. Intro to Python and IDLE (Expected Time: 15 minutes)
-2. Operations (Expected Time: 15 minutes)
-3. Variables and Assignments (Expected Time: 30 minutes)
-4. Types (Expected Time: 50 minutes)
-
-#### Activities in Chapter 1
-
-
+1. Intro to Python and IDLE (Expected Time: 30 minutes)
+2. Operations (Expected Time: 40 minutes)
+3. Variables and Assignments (Expected Time: 50 minutes)
 
 ### Lesson 2
+4. Types (Expected Time: 60 minutes)
 5. Conditionals (Expected Time: 25 minutes)
-6. Functions (Expected Time: 30 minutes)
-7. Loops (Expected Time: 20 minutes)
-8. Arrays and Lists (Expected Time: 25 minutes)
+6. Functions (Expected Time: 35 minutes)
 
 ### Lesson 3
+7. Loops (Expected Time: 25 minutes)
+8. Arrays and Lists (Expected Time: 65 minutes)
+
+### Optional
 9. Modules and Packages (Expected Time: 30 minutes)
+
+### Cut
 10. Exceptions (Expected Time: 25 minutes)
 11. External Systems - Going Forward (Expected Time: 55 minutes)
 
