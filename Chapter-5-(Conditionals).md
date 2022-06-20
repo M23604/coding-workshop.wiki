@@ -31,7 +31,6 @@ In this chapter, we will be looking at conditionals -- that is, making some code
 A vast majority of conditions you will encounter will involve comparisons, such as checking whether a number is more than a certain value, or if a user submitted password is equal to the correct password. In Python, there are six comparison operators, as shown below:
 
 | Operation               | Symbol        | Example that yields True | Example that yields False |
-|
 |-------------------------|---------------|--------------------------|---------------------------|
 | Equal                   |<code>==</code>|<code>(1 + 2) == 3</code> |<code>"abc" == "ab"</code> |
 | Not Equal               |<code>!=</code>|<code>1 != 2</code>       |<code>2 * 3 != 6</code>    |
