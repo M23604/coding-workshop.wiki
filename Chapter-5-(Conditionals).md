@@ -52,36 +52,94 @@ Traceback (most recent call last):
 TypeError: '<' not supported between instances of 'int' and 'str'
 ```
 
+Other than comparison operators, another commonly used condition is that using the <code>in</code> keyword. The <code>in</code> keyword can only be used for certain types, the only relevant one for us right now being <code>str</code>. Below shows some examples of how the <code>in</code> keyword behaves:
 
-The structure of an if statement goes:
+```py
+>>> "abc" in "abcd"
+True
+>>> "abcd" in "abdc"
+False
+```
+
+## The <code>if</code> statement
+
+
+The structure of an <code>if</code> statement goes:
+
 ```py
 if(condition):
     #These lines will only execute if condition is True
 ```
 
-So now we can write our calculator program:
+Note that the spaces before the lines of code inside the if statement **are** important! Python uses the tab character to distinguish between sections of your code, known as __blocks__. Essentially, using tabs before the relevant lines of code is how Python knows whether you want the line to always run, or to only run as part of the condition. Similarly, do not forget the colon (:) after the <code>if</code> statement, as it tells Python that you are beginning the <code>if</code> block. If you remember the colon, Python should indent the lines that follow for you.
+
+A simple example is shown below:
+
 ```py
-print("All-Purpose Calculator")
-num_1 = int(input("Enter number 1: "))
-num_2 = int(input("Enter number 2: "))
-operation = input("Enter operation (+,-,*,/): ")
-if(operation == "+"):
-    result = num_1 + num_2
-if(operation == "-"):
-    result = num_1 - num_2
-if(operation == "*"):
-    result = num_1 * num_2
-if(operation == "/"):
-    result = num_1 / num_2
-print("The answer is " + str(result))
+>>> a = 1
+>>> if a == 1:
+        print("The condition is true!")
+The condition is true!
 ```
 
-This works! But we can simplify it with the **else statement** :
+## The <code>elif</code> statement
+
+<code>elif</code> is short for "else if". These statements must be placed after an <code>if</code> statement, and code within the <code>elif</code> block will run only if the condition for all above <code>if</code> and <code>elif</code> blocks are False __and__ their own condition is true. For example:
+
 ```py
-if(condition):
-    #These lines will only run if condition is True
+>>> a = 3
+>>> if a < 4: 
+        print("a is less than 4")
+    elif a < 5:
+        print("a is less than 5")
+a is less than 4
+```
+
+In the above example, the condition <code>a < 4</code> is found to be True, so the code within the <code>if</code> block runs. Consequently, the entire <code>elif</code> block is skipped, and the second message is not printed, despite the condition <code>a < 5</code> being True. Hence, in the following example:
+
+```py
+>>> a = 3
+>>> if a == 4: 
+        print("a is equal to 4")
+    elif a < 4:
+        print("a is less than 4")
+a is less than 4
+```
+
+The first condition of <code>a == 4</code> is False, so Python continues and checks the condition for the elif block <code>a < 4</code>, which is found to be True. Hence, the second statement is printed.
+
+At the beginning of this section, it was mentioned that <code>elif</code> blocks will run if all above blocks have their conditions False. Indeed, after the initial <code>if</code> block, you may have as many <code>elif</code> statements as you want, which will be checked in order. Another way of remembering this is that only the first block that Python comes across with its condition met will be run -- anything that comes after will be immediately skipped.
+
+For example, you could run the following code to check if a user input value is higher or lower than a certain number:
+```py
+ans = 40
+guess = int(input("Guess a whole number between 1 and 100: "))
+if guess > ans:
+    print("Too high!")
+elif guess < ans:
+    print("Too low!")
+elif guess == ans:
+    print("Correct!")
+```
+
+## The <code>else</code> statement
+
+Notice that in the above example, by the time we reach the condition <code>guess == ans</code>, it must always be True, since the guessed value is not higher than or lower than the correct answer. Thus, in such a scenario, we can instead use an <code>else</code> block.
+
+You may choose to write an <code>else</code> block after your <code>if</code> statement as well as as many <code>elif</code> statements as you wish. The <code>else</code> block will run if none of the previous statements have run: it is identical to an <code>elif</code> statement with condition of simply True. Since nothing after the <code>else</code> block will ever run (remember the rule of only one block in the whole chain ever running), the <code>else</code> block must be placed at the end.
+
+The above example changed to use an <code>else</code> block would look like the following:
+
+```py
+ans = 40
+guess = int(input("Guess a whole number between 1 and 100: "))
+if guess > ans:
+    print("Too high!")
+elif guess < ans:
+    print("Too low!")
 else:
-    #These lines will only run if condition is False
+    print("Correct!")
 ```
 
-Since the only four options are +, -, * or /, we need not check in the last if statement if `operation == "/"` . We can just assume it is "/", since there are no other options.
+With that, you have learned the whole <code>if-elif-else</code> structure of conditional blocks!
+
