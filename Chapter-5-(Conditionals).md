@@ -1,6 +1,6 @@
-## Ignore this, I will come back to this later
+## Program Flow
 
-With the tools you have, you should be able to write programs like a simple addition calculator:
+So far, you've learned the fundamental building blocks of Python. That means you can make simple processes, such as this Addition Calculator shown below:
 
 ```py
 print("Addition Calculator")
@@ -10,11 +10,9 @@ result = num_1 + num_2
 print("The answer is " + str(result))
 ```
 
-Notice that every line of code will run sequentially. No line will be skipped during execution.
+Like every program you have made before, the above lines of code will run from the topmost line to the bottommost line, in that order, and every single line will be run. 
 
-Now, we wish to extend this to the four arithmetic operations: addition, subtraction, multiplication and division.
-The user not only needs to specify the two numbers but also what type of operation they want to carry out.
-But how do you do this? We will have to code four different lines for the four different operations, but we only want the relevant line to run!
+However, for many programs, we will not want every single line to run -- sometimes, we will want the program behavior to change based on the user's input, or a particular value of a variable. For example, if we wanted the calculator to be able to calculate an operation of the user's choosing, there would be no way to do it using what we have learned so far. An example of a (feeble) attempt at doing so can be seen below:
 
 ```py
 #Python runs all the lines in order. The final value of result will always be num_1 divided by num_2, since it replaces the previous values in the last line
@@ -24,7 +22,15 @@ result = num_1 * num_2
 result = num_1 / num_2
 ```
 
-This is where **if statements** come in.
+To model more complex behavior, we will need techniques that allow us to skip lines, or run some lines more than once. In this chapter as well as the subsequent two, you will learn these techniques.
+
+## Conditionals and Conditions
+
+In this chapter, we will be looking at conditionals -- that is, making some code run only if some condition is satisfied. Before we look at the syntax of doing so, we need to understand how to define conditions. In Python, conditions should always resolve to a boolean value -- True if the condition is met and False if it is not. 
+
+A vast majority of conditions you will encounter will involve comparisons, such as checking whether a number is more than a certain value, or if a user submitted password is equal to the correct password. In Python, there are six comparison operators, as shown below:
+
+(TBC)
 
 The structure of an if statement goes:
 ```py
