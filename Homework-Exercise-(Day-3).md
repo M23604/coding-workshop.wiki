@@ -60,3 +60,4 @@ def hcf(x, y):
 </p>
 </details>
 
+From here, all you need to do is divide the numerator and denominator by this highest common factor and you have the fraction in its simplest form.
