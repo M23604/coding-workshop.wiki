@@ -15,9 +15,9 @@ The output of this operation is 1 2/3.
 
 <details><summary>Hint for `%` operator to be implemented</summary>
 <p>
-Remember if you have two numbers `a` and `b`, and `a > b`, then `a = q * b + r`. You can derive `q` via the `//` operator and `r` via the `%` operator.
+Remember if you have two numbers <code>a</code> and <code>b</code>, and <code>a > b</code>, then <code>a = q * b + r</code>. You can derive <code>q</code> via the <code>//</code> operator and <code>r</code> via the <code>%</code> operator.
 	
-Hence, `a/b = q r/b`
+Hence, <code>a/b = q r/b</code>!
 	
 Example:
 ```python
@@ -27,8 +27,6 @@ denominator = b
 ```
 </p>
 </details>
-
-Hint: think about it, do the `//` and `%` operations help you here in any way?
 
 In some cases, the fraction may not be simplified. Hence, we need to find the Highest Common Factor of the two numbers in the numerator and denominator.
 
@@ -47,7 +45,7 @@ If `r = 0`, then `hcf(a, b) = b`.
 
 <details><summary>Hint for Implementing HCF</summary>
 <p>
-We realise this is really, really challenging to implement. Hence, here is our implementation of the `hcf` function. Basically, `r` can be computed via the `%` operator.
+We realise this is really, really challenging to implement. Hence, here is our implementation of the <code>hcf</code> function. Basically, <code>r</code> can be computed via the <code>%</code> operator.
 
 ```python
 def hcf(x, y):
