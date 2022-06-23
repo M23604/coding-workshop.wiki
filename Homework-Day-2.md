@@ -8,10 +8,10 @@ Design a very simple calculator that takes the following input first:
 What is your operation? (+,-,*,/): <input here>
 ```
 
-<details>
-<summary>Hint #1</summary>
+<details><summary>Hint #1</summary>
 <p>
-As you learnt with conditionals, this is actually really easy. All you have to do is run it through a control flow like this:	
+As you learnt with conditionals, this is actually really easy. All you have to do is run it through a control flow like this:
+
 ```python
 if operation == "+": do something
 elif operation == "-": do something
