@@ -7,11 +7,11 @@ num1 = float(input("What is your first number? : "))
 num2 = float(input("What is your second number? : "))
 
 
-if operation == "+":
+if operator == "+":
 	output = num1 + num2
-elif operation == "-":
+elif operator == "-":
 	output = num1 - num2
-elif operation == "*":
+elif operator == "*":
 	output = num1 * num2
 else:
 	output = num1 / num2
