@@ -19,9 +19,14 @@ In some cases, the fraction may not be simplified. Hence, we need to find the Hi
 
 This can be achieved via the Euclidean Algorithm. If you don't know what that is, don't worry.
 
+
+
+
 Basically, if you have any two numbers $a$ and $b$ (given $a > b$), you can represent the two numbers as follows:
 
-$$a = q \times b + r$$
+$$
+a = q \times b + r
+$$
 
 Basically, the algorithm states that the $hcf(a, b) = hcf(b, r)$
 
