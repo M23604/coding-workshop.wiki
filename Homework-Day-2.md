@@ -10,6 +10,7 @@ What is your operation? (+,-,*,/): <input here>
 
 <details>
     <summary>Hint #1</summary>
+	<p>
     As you learnt with conditionals, this is actually really easy. All you have to do is run it through a control flow like this:
 	
 	```python
@@ -18,6 +19,7 @@ What is your operation? (+,-,*,/): <input here>
 	elif operation == "*": do something
 	else: do something
 	```
+	</p>
 </details>
 
 
