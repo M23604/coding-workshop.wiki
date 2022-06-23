@@ -13,7 +13,7 @@ What is the second number? : 3
 The output of this operation is 1 2/3.
 ```
 
-<details><summary>Hint for `%` operator to be implemented</summary>
+<details><summary>Hint for <code>%</code> operator to be implemented</summary>
 <p>
 Remember if you have two numbers <code>a</code> and <code>b</code>, and <code>a > b</code>, then <code>a = q * b + r</code>. You can derive <code>q</code> via the <code>//</code> operator and <code>r</code> via the <code>%</code> operator.
 	
@@ -24,6 +24,17 @@ Example:
 integer_component = a // b
 numerator = a % b
 denominator = b
+```
+</p>
+</details>
+
+<details><summary>Hint for <code>output</code></summary>
+<p>
+To put the <code>integer_component</code>, <code>numerator</code> and <code>denominator</code> together, we need to convert each of them to strings via the <code>str</code> typecasting.
+
+Basically:
+```python
+output = str(integer_component)+" "+str(numerator)+"/"+str(denominator)
 ```
 </p>
 </details>
