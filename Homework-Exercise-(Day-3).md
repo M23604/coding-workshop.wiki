@@ -4,7 +4,7 @@ Now let's get more creative.
 
 Give an option for fraction via the symbol "%".
 
-If the user inputs this symbol and puts in any two numbers, the output should ideally be a mixed number. (This means that the inputs should not be typecasted as `floats`, but `integers`)
+If the user inputs this symbol and puts in any two numbers, the output should ideally be a mixed number. (This means that the inputs should not be typecasted as `floats`, but `ints`)
 
 ```
 What is your operation? (+,-,*,/,%,q): %
@@ -78,21 +78,21 @@ Store all of this in a `calculator` function, which runs this continuously until
 Basically:
 
 ```
-===========
+===============
 # Calculator! #
-===========
+===============
 What is your operation? (+,-,*,/,%,q): /
-What is the first number? : 5
-What is the second number? : 3
-The output of this operation is 1.666666666666667.
-What is your operation? (+,-,*,/,%,q): +
-What is the first number? : 5
-What is the second number? : 3
+What is your first number? : 5
+What is your second number? : 3
+The output of this operation is 1.6666666666666667.
+What is your next operation? (+,-,*,/,%,q): +
+What is your first number? : 5
+What is your second number? : 3
 The output of this operation is 8.
-What is your operation? (+,-,*,/,%,q): %
-What is the first number? : 5
-What is the second number? : 3
+What is your next operation? (+,-,*,/,%,q): %
+What is your first number? : 5
+What is your second number? : 3
 The output of this operation is 1 2/3.
-What is your operation? (+,-,*,/,%,q): q
+What is your next operation? (+,-,*,/,%,q): q
 Terminated!
 ```
