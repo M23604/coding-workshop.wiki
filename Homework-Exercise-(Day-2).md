@@ -45,6 +45,20 @@ Then print out the output:
 The output of this operation is <output here>.
 ```
 
+<details><summary>Hint #3</summary>
+<p>
+How do we add a <code>"."</code> right after the output?
+	
+Basically, you need the typecast the output to <code>str</code>.
+
+Essentially:
+
+```python
+print("The output of this operation is", str(output)+".")
+```
+</p>
+</details>
+
 Note: the numbers should support up till decimal point numbers. If you want to try further, try implementing this same feature for **complex** numbers.
 
 
