@@ -51,7 +51,7 @@ We realise this is really, really challenging to implement. Hence, here is our i
 def hcf(x, y):
 	if x < y:
 		# this is to standardize that x must be larger than or equal to y
-		x, y = y, x # swaps both numbers
+		x, y = y, x # swaps both numbers. This is known as multiple assignment, where x and y are assigned each other's values at the same time.
 		
 	while y != 0:
 		x, y = y, x % y
