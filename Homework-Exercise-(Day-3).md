@@ -28,7 +28,7 @@ denominator = b
 </p>
 </details>
 
-In some cases, the fraction may not be simplified. Hence, we need to find the Highest Common Factor of the two numbers in the numerator and denominator.
+In some cases, the fraction may not be simplified. Hence, we need to find the Highest Common Factor (HCF) of the two numbers in the numerator and denominator. The HCF of two or more numbers is the greatest factor that divides the numbers. For example, 2 is the HCF of 4 and 6, because 2 is the largest number such that 4 divided by 2 and 6 divided by 2 both give integers.
 
 This can be achieved via the Euclidean Algorithm. If you don't know what that is, don't worry.
 
