@@ -29,6 +29,16 @@ What is the first number? : <input here>
 What is the second number? : <input here>
 ```
 
+<details><summary>Hint #2</summary>
+<p>
+If you don't remember how to take inputs and typecasting, the following is representative of what you need to do:
+
+```python
+num = float(input("What is your ______ number? : "))
+```
+</p>
+</details>
+
 Then print out the output:
 
 ```
