@@ -33,7 +33,7 @@ else:
 	numerator /= factor
 	denominator /= factor
 	
-	output = str(integer_component) + " " + str(numerator) + "/" + str(denominator)
+	output = str(int(integer_component)) + " " + str(int(numerator)) + "/" + str(int(denominator))
 	
 	
 	
