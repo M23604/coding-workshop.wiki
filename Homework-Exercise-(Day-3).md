@@ -13,14 +13,26 @@ What is the second number? : 3
 The output of this operation is 1 2/3.
 ```
 
+<details><summary>Hint for `%` operator to be implemented</summary>
+<p>
+Remember if you have two numbers `a` and `b`, and `a > b`, then `a = q * b + r`. You can derive `q` via the `//` operator and `r` via the `%` operator.
+	
+Hence, `a/b = q r/b`
+	
+Example:
+```python
+integer_component = a // b
+numerator = a % b
+denominator = b
+```
+</p>
+</details>
+
 Hint: think about it, do the `//` and `%` operations help you here in any way?
 
 In some cases, the fraction may not be simplified. Hence, we need to find the Highest Common Factor of the two numbers in the numerator and denominator.
 
 This can be achieved via the Euclidean Algorithm. If you don't know what that is, don't worry.
-
-
-
 
 Basically, if you have any two numbers $a$ and $b$ (given $a > b$), you can represent the two numbers as follows:
 
