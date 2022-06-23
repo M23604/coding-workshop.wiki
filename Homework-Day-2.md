@@ -58,5 +58,4 @@ The output of this operation is 8.
 ```
 
 
-Hint: use a set of if/elif/else statements to evaluate the user input.
 
