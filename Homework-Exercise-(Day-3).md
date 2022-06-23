@@ -4,10 +4,10 @@ Now let's get more creative.
 
 Give an option for fraction via the symbol "%".
 
-If the user inputs this symbol and puts in any two numbers, the output should ideally be a mixed number.
+If the user inputs this symbol and puts in any two numbers, the output should ideally be a mixed number. (This means that the inputs should not be typecasted as `floats`, but `integers`)
 
 ```
-What is your operation? (+,-,*,/,%): %
+What is your operation? (+,-,*,/,%,q): %
 What is the first number? : 5
 What is the second number? : 3
 The output of this operation is 1 2/3.
@@ -73,4 +73,26 @@ def hcf(x, y):
 
 From here, all you need to do is divide the numerator and denominator by this highest common factor and you have the fraction in its simplest form.
 		
-Store all of this in a `calculator` function.
+Store all of this in a `calculator` function, which runs this continuously until the user puts `q` in the `operator` bracket.
+
+Basically:
+
+```
+===========
+# Calculator! #
+===========
+What is your operation? (+,-,*,/,%,q): /
+What is the first number? : 5
+What is the second number? : 3
+The output of this operation is 1.666666666666667.
+What is your operation? (+,-,*,/,%,q): +
+What is the first number? : 5
+What is the second number? : 3
+The output of this operation is 8.
+What is your operation? (+,-,*,/,%,q): %
+What is the first number? : 5
+What is the second number? : 3
+The output of this operation is 1 2/3.
+What is your operation? (+,-,*,/,%,q): q
+Terminated!
+```
