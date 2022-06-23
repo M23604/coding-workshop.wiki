@@ -22,20 +22,20 @@ This can be achieved via the Euclidean Algorithm. If you don't know what that is
 
 
 
-Basically, if you have any two numbers $a$ and $b$ (given $a > b$), you can represent the two numbers as follows:
+Basically, if you have any two numbers `a` and `b` (given `a > b`), you can represent the two numbers as follows:
 
-$$
-a = q \times b + r
-$$
+```
+a = q * b + r
+```
 
-Basically, the algorithm states that the $hcf(a, b) = hcf(b, r)$
+Basically, the algorithm states that the `hcf(a, b) = hcf(b, r)`.
 
-If $r = 0$, then $hcf(a, b) = b$.
+If `r = 0`, then `hcf(a, b) = b`.
 
 
 <details><summary>Hint for Implementing HCF</summary>
 <p>
-We realise this is really, really challenging to implement. Hence, here is our implementation of the $hcf$ function. Basically, $r$ can be computed via the `%` operator.
+We realise this is really, really challenging to implement. Hence, here is our implementation of the `hcf` function. Basically, `r` can be computed via the `%` operator.
 
 ```python
 def hcf(x, y):
