@@ -54,8 +54,6 @@ Basically, the algorithm states that the `hcf(a, b) = hcf(b, r)`.
 If `r = 0`, then `hcf(a, b) = b`.
 
 
-<details><summary>Hint for Implementing HCF</summary>
-<p>
 We realise this is really, really challenging to implement. Hence, here is our implementation of the <code>hcf</code> function. Basically, <code>r</code> can be computed via the <code>%</code> operator.
 
 ```python
@@ -68,8 +66,8 @@ def hcf(x, y):
 		x, y = y, x % y
 	return x
 ```
-</p>
-</details>
+
+
 
 From here, all you need to do is divide the numerator and denominator by this highest common factor and you have the fraction in its simplest form.
 		
