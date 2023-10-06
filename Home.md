@@ -2,7 +2,7 @@ Welcome to the Python Coding Workshop!
 
 ## The Curriculum
 
-This Coding Workshop covers the fundamentals of the Python Programming Language, and is ideally taught over 3 Days with
+This Coding Workshop covers the fundamentals of the Python Programming Language, and is intended to be taught over 3 Days with
 2 Hours of Lessons per day. The topics are as follows:
 
 <table>
@@ -55,7 +55,7 @@ This Coding Workshop covers the fundamentals of the Python Programming Language,
         <td colspan="1" rowspan="1"><code>elif</code> Statement and Control Flow</td>
     </tr>
     <tr>
-        <td colspan="1" rowspan="3">7</td>
+        <td colspan="1" rowspan="3">6</td>
         <td colspan="1" rowspan="3">Functions</td>
         <td colspan="1" rowspan="1">Defining Functions</td>
     </tr>
@@ -66,7 +66,7 @@ This Coding Workshop covers the fundamentals of the Python Programming Language,
         <td colspan="1" rowspan="1">Functions as Objects (e.g. <code>map</code>, <code>filter</code>, etc.)</td>
     </tr>
     <tr>
-        <td colspan="1" rowspan="2">6</td>
+        <td colspan="1" rowspan="2">7</td>
         <td colspan="1" rowspan="2">Loops</td>
         <td colspan="1" rowspan="1"><code>for</code> Loop</td>
     </tr>
@@ -75,19 +75,24 @@ This Coding Workshop covers the fundamentals of the Python Programming Language,
     </tr>
     <tr>
         <td colspan="1" rowspan="2">8</td>
+        <td colspan="1" rowspan="2">Modules</td>
+        <td colspan="1" rowspan="1"><code>math</code> Library</td>
+    </tr>
+    <tr>
+        <td colspan="1" rowspan="1"><code>random</code> Library</td>
+    </tr>
+</table>
+
+Additionally, the following topics will not be covered in the workshop, but we encourage students use the notes as a starting point to learn about them, as they are very important.
+
+<table>
+    <tr>
+        <td colspan="1" rowspan="2">9</td>
         <td colspan="1" rowspan="2">Arrays / Lists</td>
         <td colspan="1" rowspan="1">Storage, Append and Remove</td>
     </tr>
     <tr>
         <td colspan="1" rowspan="1">Indexing (and String Indexing)</td>
-    </tr>
-    <tr>
-        <td colspan="1" rowspan="2">9</td>
-        <td colspan="1" rowspan="2">External Libraries</td>
-        <td colspan="1" rowspan="1"><code>math</code> Library</td>
-    </tr>
-    <tr>
-        <td colspan="1" rowspan="1"><code>random</code> Library</td>
     </tr>
     <tr>
         <td colspan="1" rowspan="2">10</td>
