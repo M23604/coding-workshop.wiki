@@ -120,15 +120,12 @@ Additionally, the following topics will not be covered in the workshop, but we e
 
 ## Session Details
 
-Our sessions will take place from 16th to 18th March on Zoom or Teams. The current curriculum plan is as follows:
+|Day|Duration|Topics Covered|
+|---|---|---|
+|Day 1|2 Hours|Topics 1 - 3|
+|Day 2|2 Hours|Topics 4 - 5|
+|Day 3|2 Hours|Topics 6 - 8|
 
-|Day|Date|Duration|Topics Covered|
-|---|---|---|---|
-|Day 1|16th March|2 Hours|Topics 1 - 4|
-|Day 2|17th March|2 Hours|Topics 5 - 8|
-|Day 3|18th March|2 Hours|Topics 9 - 11|
-
-We have yet to trial run this curriculum, so we will require a lot more time to confirm this schedule.
 
 ## Lesson Plan
 
