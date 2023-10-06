@@ -55,14 +55,6 @@ This Coding Workshop covers the fundamentals of the Python Programming Language,
         <td colspan="1" rowspan="1"><code>elif</code> Statement and Control Flow</td>
     </tr>
     <tr>
-        <td colspan="1" rowspan="2">6</td>
-        <td colspan="1" rowspan="2">Loops</td>
-        <td colspan="1" rowspan="1"><code>for</code> Loop</td>
-    </tr>
-    <tr>
-        <td colspan="1" rowspan="1"><code>while</code> Loop</td>
-    </tr>
-    <tr>
         <td colspan="1" rowspan="3">7</td>
         <td colspan="1" rowspan="3">Functions</td>
         <td colspan="1" rowspan="1">Defining Functions</td>
@@ -72,6 +64,14 @@ This Coding Workshop covers the fundamentals of the Python Programming Language,
     </tr>
     <tr>
         <td colspan="1" rowspan="1">Functions as Objects (e.g. <code>map</code>, <code>filter</code>, etc.)</td>
+    </tr>
+    <tr>
+        <td colspan="1" rowspan="2">6</td>
+        <td colspan="1" rowspan="2">Loops</td>
+        <td colspan="1" rowspan="1"><code>for</code> Loop</td>
+    </tr>
+    <tr>
+        <td colspan="1" rowspan="1"><code>while</code> Loop</td>
     </tr>
     <tr>
         <td colspan="1" rowspan="2">8</td>
