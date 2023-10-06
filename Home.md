@@ -141,17 +141,15 @@ In lesson 1, we will be covering the following topics:
 
 ### Lesson 2
 4. Types (Expected Time: 60 minutes)
-5. Conditionals (Expected Time: 25 minutes)
-6. Functions (Expected Time: 35 minutes)
+5. Conditionals (Expected Time: 60 minutes)
 
 ### Lesson 3
-7. Loops (Expected Time: 25 minutes)
-8. Arrays and Lists (Expected Time: 65 minutes)
+6. Functions (Expected Time: 45 minutes)
+7. Loops (Expected Time: 45 minutes)
+8. Modules and Packages (Expected Time: 30 minutes)
 
-### Optional
-9. Modules and Packages (Expected Time: 30 minutes)
-
-### Cut
+### For your future learning
+9. Arrays and Lists (Expected Time: 65 minutes)
 10. Exceptions (Expected Time: 25 minutes)
 11. External Systems - Going Forward (Expected Time: 55 minutes)
 
